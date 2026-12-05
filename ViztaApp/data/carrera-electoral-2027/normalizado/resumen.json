@@ -40,7 +40,7 @@
     {
       "clave": "candidaturas",
       "nombre": "Carrera Electoral 2027 — Candidaturas",
-      "filas": 25,
+      "filas": 114,
       "columnas": 31,
       "row_codex_type": "Actor",
       "match_column": "persona"
@@ -116,5 +116,11 @@
       "TODOS: hay un anuncio de presentación futura del binomio, no una proclamación leída",
       "Impugnaciones: el amparo del PAN es sobre su cancelación y en esta lectura no apareció número de expediente"
     ]
+  },
+  "ronda_3": {
+    "fecha": "2026-12-05",
+    "candidaturas": 114,
+    "filas_nuevas": 0,
+    "nota": "Las planillas pedidas ya estaban en el conjunto. Esta pasada contrastó las fuentes y corrigió casillas, el nombre de Shirley Rivera y notas de revisión. La descripción del conjunto no se pudo reescribir."
   }
 }
