@@ -1,7 +1,7 @@
 {
   "clave": "impugnaciones",
   "nombre": "Carrera Electoral 2027 — Impugnaciones",
-  "descripcion": "Expedientes de impugnación. Vacío al 5-dic-2026: no había un expediente verificado en esta carga. Si aparece uno, se guarda número, instancia y estado, sin acusaciones.",
+  "descripcion": "Expedientes de impugnación. Sin expedientes verificados en esta carga. Si aparece uno ante el TSE, la Corte Suprema o la Corte de Constitucionalidad, se guarda número de expediente, instancia y estado, sin acusaciones.",
   "source": "Fuentes verificadas, corte 2026-12-05",
   "tags": [
     "carrera-electoral-2027",

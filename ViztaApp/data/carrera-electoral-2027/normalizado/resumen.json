@@ -40,7 +40,7 @@
     {
       "clave": "candidaturas",
       "nombre": "Carrera Electoral 2027 — Candidaturas",
-      "filas": 19,
+      "filas": 25,
       "columnas": 31,
       "row_codex_type": "Actor",
       "match_column": "persona"
@@ -101,5 +101,20 @@
       "row_codex_type": null,
       "match_column": null
     }
-  ]
+  ],
+  "ronda_2": {
+    "fecha": "2026-12-05",
+    "verificacion": "Firecrawl para las notas y la cuenta del TSE leída en X.",
+    "candidaturas": 25,
+    "binomios_agregados": [
+      "CREO: Neto Bran y Leonel Rodríguez Samayoa, 2026-11-08, Publinews y Prensa Libre",
+      "VIVA: Armando Damián Castillo Alvarado y Luis Miguel Ralda Moreno, 2026-10-24, Prensa Libre",
+      "SERVIR: Carlos Pineda y André Pozuelos, 2026-12-05, Prensa Libre"
+    ],
+    "retenido": [
+      "UNE, Vamos y Raíces: el corte del 30-nov los trae como asamblea programada o sin confirmar, no como binomio proclamado",
+      "TODOS: hay un anuncio de presentación futura del binomio, no una proclamación leída",
+      "Impugnaciones: el amparo del PAN es sobre su cancelación y en esta lectura no apareció número de expediente"
+    ]
+  }
 }
