@@ -1,0 +1,72 @@
+{
+  "Neto Bran": {
+    "nacionalidad": {"valor": "Guatemala", "url": "https://es.wikipedia.org/wiki/Neto_Bran"},
+    "fecha_nacimiento": {"valor": "1980-09-23", "url": "https://es.wikipedia.org/wiki/Neto_Bran"},
+    "profesion": {"valor": "Político. Alcalde de Mixco.", "url": "https://es.wikipedia.org/wiki/Neto_Bran"},
+    "foto": {"valor": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Neto_bran.jpg", "url": "https://es.wikipedia.org/wiki/Neto_Bran"},
+    "nombre_legal": {"valor": "Ernest Steve Bran Montenegro", "url": "https://es.wikipedia.org/wiki/Neto_Bran"},
+    "progresiones_extra": [
+      {"titulo": "Asume la alcaldía de Mixco", "fecha": "2016-01-15", "url": "https://es.wikipedia.org/wiki/Neto_Bran"}
+    ],
+    "descripcion_extra": "Wikipedia lo identifica como Ernest Steve Bran Montenegro, nacido en Mixco el 23 de septiembre de 1980, alcalde de Mixco desde el 15 de enero de 2016."
+  },
+  "Armando Damián Castillo Alvarado": {
+    "nacionalidad": {"valor": "Guatemala", "url": "https://es.wikipedia.org/wiki/Armando_Castillo"},
+    "fecha_nacimiento": {"valor": "1965-09-27", "url": "https://es.wikipedia.org/wiki/Armando_Castillo"},
+    "profesion": {"valor": "Empresario y político.", "url": "https://es.wikipedia.org/wiki/Armando_Castillo"},
+    "foto": {"valor": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Retrato_oficial_de_Armando_Dami%C3%A1n_Castillo_Alvarado%2C_Deputado_del_Congreso_%282020%29_%28cropped%29.jpg", "url": "https://es.wikipedia.org/wiki/Armando_Castillo"},
+    "progresiones_extra": [
+      {"titulo": "Asume la secretaría general de Visión con Valores", "fecha": "2014-07-26", "url": "https://es.wikipedia.org/wiki/Armando_Castillo"},
+      {"titulo": "Diputado por listado nacional", "fecha": "2020-01-14", "fecha_fin": "2024-01-14", "url": "https://es.wikipedia.org/wiki/Armando_Castillo"},
+      {"titulo": "Tercer vicepresidente del Congreso", "fecha": "2020-01-14", "fecha_fin": "2022-01-14", "url": "https://es.wikipedia.org/wiki/Armando_Castillo"}
+    ],
+    "ejes": {
+      "social": {
+        "valor": "Conservador",
+        "base": "Wikipedia registra que en 2022 votó a favor del decreto 18-2022, que aumentaba penas por aborto y rechazaba la diversidad de género. Es un voto, no un perfil completo.",
+        "url": "https://es.wikipedia.org/wiki/Armando_Castillo",
+        "confianza": "media"
+      }
+    },
+    "descripcion_extra": "Wikipedia lo identifica como empresario y político nacido en Nebaj el 27 de septiembre de 1965, secretario general de VIVA desde 2014 y diputado por listado nacional entre 2020 y 2024."
+  },
+  "Shirley Rivera": {
+    "fecha_nacimiento": {"valor": "1971-09-22", "url": "https://es.wikipedia.org/wiki/Shirley_Rivera"},
+    "profesion": {"valor": "Política y diputada.", "url": "https://es.wikipedia.org/wiki/Shirley_Rivera"},
+    "foto": {"valor": "https://www.congreso.gob.gt/perfil_diputado/785", "url": "https://www.congreso.gob.gt/perfil_diputado/785", "nota": "La ficha del Congreso trae la foto. El sitio bloquea el uso directo de la imagen."},
+    "nombre_legal": {"valor": "Shirley Joanna Rivera Zaldaña", "url": "https://www.congreso.gob.gt/perfil_diputado/785"},
+    "progresiones_extra": [
+      {"titulo": "Diputada al Congreso", "fecha": "2020", "url": "https://en.wikipedia.org/wiki/Shirley_Rivera"},
+      {"titulo": "Presidenta del Congreso", "fecha": "2022", "fecha_fin": "2024", "url": "https://es.wikipedia.org/wiki/Shirley_Rivera"}
+    ],
+    "descripcion_extra": "El perfil del Congreso y Wikipedia escriben Shirley Joanna Rivera Zaldaña, nacida el 22 de septiembre de 1971. La nota de La Hora de la proclamación solo dice Shirley Rivera. El segundo apellido Zaldaña sale del Congreso y de Wikipedia, no de esa nota.",
+    "confianza_nota": "La fecha de nacimiento y el nombre legal salen del extracto de búsqueda de Wikipedia y del perfil del Congreso, no de una lectura completa de esas páginas en esta pasada."
+  },
+  "Nery René Mazariegos": {
+    "dudosa_fuente": {
+      "valor": "Perfil del Congreso a nombre de Nery René Mazariegos López, nacimiento 30-07-1962, distrito Quetzaltenango, partido VIVA en ese perfil.",
+      "url": "https://www.congreso.gob.gt/perfil_diputado/845"
+    }
+  },
+  "Luis Miguel Ralda Moreno": {
+    "profesion": {"valor": "Fue ministro de la Defensa en el gobierno de Jimmy Morales, según Prensa Libre.", "url": "https://www.prensalibre.com/guatemala/politica/partido-viva-proclama-a-candidatos-a-binomio-presidencial-y-para-alcalde-de-la-capital-breaking/"},
+    "progresiones_extra": [
+      {"titulo": "Ministro de la Defensa en el gobierno de Jimmy Morales", "fecha": "", "url": "https://www.prensalibre.com/guatemala/politica/partido-viva-proclama-a-candidatos-a-binomio-presidencial-y-para-alcalde-de-la-capital-breaking/"}
+    ]
+  },
+  "Rafael Ernesto Díaz Aitkenhead": {
+    "profesion": {"valor": "Secretario general de CREO. eP Investiga dice que fue concejal séptimo en Cobán entre 2020 y 2024.", "url": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/"}
+  },
+  "José Pablo Mendoza Franco": {
+    "profesion": {"valor": "Diputado, según eP Investiga.", "url": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/"}
+  },
+  "Dalila Iliana Del Rosario Maldonado Gramajo": {
+    "profesion": {"valor": "Abogada, según eP Investiga.", "url": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/"}
+  },
+  "Marlon Jose Muralles Rivera": {
+    "profesion": {"valor": "Asesor parlamentario de la bancada CREO, según eP Investiga.", "url": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/"}
+  },
+  "Adrián Alexander Pérez Monge": {
+    "profesion": {"valor": "eP Investiga dice que tiene 23 años. No publica la fecha de nacimiento.", "url": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/"}
+  }
+}

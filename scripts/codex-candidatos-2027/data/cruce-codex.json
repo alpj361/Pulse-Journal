@@ -1,0 +1,34 @@
+{
+  "fecha": "2026-12-05",
+  "nota": "reconcile_dataset no encontró filas enlazadas al conjunto (0 de 114). lookup_by_names sí encontró fichas de Actor por nombre. Una coincidencia parcial de otro tipo (post, evento) no cuenta como ficha de la persona.",
+  "ya_tiene_ficha": {
+    "Luis Fernando Aguirre Estrada": "Luis Fernando Aguirre Estrada",
+    "Ivanna María Luján Padilla": "Ivanna María Luján Padilla",
+    "Héctor Adolfo Aldana Reyes": "Héctor Adolfo Aldana Reyes",
+    "Leonel Rodríguez Samayoa": "Leonel Rodríguez Samayoa",
+    "Armando Damián Castillo Alvarado": "Armando Damián Castillo Alvarado (Armando Castillo)",
+    "Luis Miguel Ralda Moreno": "Luis Miguel Ralda Moreno",
+    "Carlos Pineda": "Carlos Pineda",
+    "Shirley Rivera": "Shirley Joanna Rivera Zaldaña (Shirley Rivera)",
+    "Manuel de Jesús Archila Cordón": "Manuel de Jesús Archila Cordón",
+    "José Pablo Mendoza Franco": "José Pablo Mendoza Franco",
+    "Rafael Ernesto Díaz Aitkenhead": "Rafael Ernesto Díaz Aitkenhead",
+    "Jazmín de la Vega": "Jazmín de la Vega",
+    "Cristian Rodolfo Álvarez Y Álvarez": "Cristian Rodolfo Álvarez y Álvarez (Cristian Álvarez)"
+  },
+  "dudosa": {
+    "César Roberto Dávila": "Hay dos fichas: «César Roberto Dávila Córdova» (diputado por Guatemala, partido Bien en esa ficha) y «César Dávila» (anuncio de UNE). No se tratan como la misma persona.",
+    "Nery René Mazariegos": "El Congreso tiene el perfil «Nery René Mazariegos López», nacido el 30-07-1962, distrito Quetzaltenango, partido VIVA en ese perfil. La fila lo trae como Nery René Mazariegos, de Cabal. No se asume que sea la misma persona.",
+    "Neto Bran": "No hay ficha de Actor. La búsqueda devolvió un post y a Ernesto Bran Colindres, diputado de Valor por El Progreso. Es otra persona."
+  },
+  "partidos": {
+    "CREO": {"estado": "ya_tiene_ficha", "nombre_codex": "Compromiso, Renovación y Orden (CREO)"},
+    "CABAL": {"estado": "ya_tiene_ficha", "nombre_codex": "Cabal (CABAL)", "nota": "También existe otra ficha llamada CABAL. No se fusionan en este borrador."},
+    "TODOS": {"estado": "ya_tiene_ficha", "nombre_codex": "TODOS - TODOS"},
+    "VIVA": {"estado": "ya_tiene_ficha", "nombre_codex": "Visión con Valores (VIVA)", "nota": "También aparece «Partido Político Visión con Valores - VIVA»."},
+    "SERVIR": {"estado": "ya_tiene_ficha", "nombre_codex": "Servir (SERVIR)", "nota": "La búsqueda por el nombre corto devolvió un recorte, no la ficha. La ficha de entidad está vinculada desde la de Carlos Pineda."},
+    "UNE": {"estado": "ya_tiene_ficha", "nombre_codex": "Unidad Nacional de la Esperanza (UNE)"},
+    "Victoria": {"estado": "ya_tiene_ficha", "nombre_codex": "VICTORIA"},
+    "Nuevos Tiempos": {"estado": "ya_tiene_ficha", "nombre_codex": "Nuevos Tiempos (NT)"}
+  }
+}
