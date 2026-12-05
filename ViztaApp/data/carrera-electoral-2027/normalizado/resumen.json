@@ -1,0 +1,105 @@
+{
+  "corte": "2026-12-05",
+  "espacio": "Carrera Electoral 2027",
+  "reglas": [
+    "Solo entra lo verificado en los archivos de esta carga.",
+    "Frente Amplio y las casillas de Nuevos Tiempos en Alta Verapaz no entran.",
+    "Ninguna candidatura queda inscrita: no hay resolución de inscripción del TSE.",
+    "AGN se atribuye como voz oficial.",
+    "Las fechas usan AAAA-MM-DD. Si la fuente da mes o rango, fecha_precision lo dice.",
+    "Los conjuntos ya existentes no se reemplazan aquí."
+  ],
+  "no_cargado": [
+    {
+      "tema": "Padrón al 16-nov-2026 (10,330,995 empadronados)",
+      "motivo": "Está verificado en el ejemplo, pero no hay un décimo conjunto aprobado para el padrón.",
+      "fuente_url": "https://tse.org.gt/comunicacion/noticias/tse-avanza-en-empadronamiento-de-ciudadanos-para-las-elecciones-generales-2027"
+    },
+    {
+      "tema": "Primer desembolso al TSE a fines de diciembre 2026",
+      "motivo": "La propuesta lo menciona, sin monto ni URL en los archivos de esta carga."
+    },
+    {
+      "tema": "Señal del binomio UNE y el resto de no_verificado",
+      "motivo": "Quedan fuera. El conjunto de señales se crea vacío."
+    },
+    {
+      "tema": "URL del sitio de TODOS para las casillas 1 y 2",
+      "motivo": "La propuesta pide añadirla y no trae la dirección."
+    }
+  ],
+  "conjuntos": [
+    {
+      "clave": "partidos",
+      "nombre": "Carrera Electoral 2027 — Partidos",
+      "filas": 29,
+      "columnas": 31,
+      "row_codex_type": "Entidad",
+      "match_column": "nombre"
+    },
+    {
+      "clave": "candidaturas",
+      "nombre": "Carrera Electoral 2027 — Candidaturas",
+      "filas": 19,
+      "columnas": 31,
+      "row_codex_type": "Actor",
+      "match_column": "persona"
+    },
+    {
+      "clave": "asambleas",
+      "nombre": "Carrera Electoral 2027 — Asambleas",
+      "filas": 4,
+      "columnas": 26,
+      "row_codex_type": "Entidad",
+      "match_column": "partido"
+    },
+    {
+      "clave": "calendario_tse",
+      "nombre": "Carrera Electoral 2027 — Calendario TSE",
+      "filas": 15,
+      "columnas": 24,
+      "row_codex_type": null,
+      "match_column": null
+    },
+    {
+      "clave": "resoluciones_tse",
+      "nombre": "Carrera Electoral 2027 — Resoluciones TSE",
+      "filas": 2,
+      "columnas": 27,
+      "row_codex_type": "Entidad",
+      "match_column": "sujeto"
+    },
+    {
+      "clave": "impugnaciones",
+      "nombre": "Carrera Electoral 2027 — Impugnaciones",
+      "filas": 0,
+      "columnas": 25,
+      "row_codex_type": null,
+      "match_column": null
+    },
+    {
+      "clave": "financiamiento",
+      "nombre": "Carrera Electoral 2027 — Financiamiento",
+      "filas": 3,
+      "columnas": 24,
+      "row_codex_type": null,
+      "match_column": null
+    },
+    {
+      "clave": "legislacion",
+      "nombre": "Carrera Electoral 2027 — Legislación electoral",
+      "filas": 1,
+      "columnas": 25,
+      "row_codex_type": "Artefacto",
+      "match_column": "numero"
+    },
+    {
+      "clave": "senales",
+      "nombre": "Carrera Electoral 2027 — Señales",
+      "filas": 0,
+      "columnas": 22,
+      "row_codex_type": null,
+      "match_column": null
+    }
+  ]
+}
