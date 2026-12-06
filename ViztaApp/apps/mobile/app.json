@@ -14,8 +14,7 @@
       "buildNumber": "34",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
-        "UIRequiresFullScreen": true,
-        "NSLocationAlwaysUsageDescription": "Vizta utiliza su ubicación para mostrar dónde se encuentra en el mapa. Si autoriza el acceso permanente, la aplicación registra las zonas por las que se desplaza —no su recorrido— para ir revelando su mapa de exploración, incluso cuando no la está usando. Esa información se guarda únicamente en este dispositivo."
+        "UIRequiresFullScreen": true
       },
       "entitlements": {
         "com.apple.developer.applesignin": [
@@ -116,9 +115,11 @@
       [
         "expo-location",
         {
-          "locationAlwaysAndWhenInUsePermission": "Vizta utiliza su ubicación para mostrar dónde se encuentra en el mapa. Si autoriza el acceso permanente, la aplicación registra las zonas por las que se desplaza —no su recorrido— para ir revelando su mapa de exploración, incluso cuando no la está usando. Esa información se guarda únicamente en este dispositivo.",
-          "locationWhenInUsePermission": "Vizta utiliza su ubicación para mostrar dónde se encuentra en el mapa mientras la aplicación está abierta, y para situar con precisión los lugares que registra en su Codex.",
-          "isAndroidBackgroundLocationEnabled": true
+          "locationAlwaysAndWhenInUsePermission": false,
+          "locationAlwaysPermission": false,
+          "locationWhenInUsePermission": "Vizta usa la ubicación para registrar dónde se escribe una nota, solo cuando se marca el lugar en la nota.",
+          "isIosBackgroundLocationEnabled": false,
+          "isAndroidBackgroundLocationEnabled": false
         }
       ]
     ],

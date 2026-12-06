@@ -20,6 +20,10 @@ export const FUNCIONES = Object.freeze({
   espacios: false,
   /** Las fichas de ítem: la ficha de una persona o institución en el feed y la del Codex. */
   fichas: false,
+  /** Compras dentro de la app (RevenueCat): la sección de plan en Ajustes. */
+  compras: false,
+  /** La sección «Uso» de Ajustes: lo gastado de cada cupo. */
+  uso: false,
 });
 
 /** `true` si la función está disponible en esta versión. */

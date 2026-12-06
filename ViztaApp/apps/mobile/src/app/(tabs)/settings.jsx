@@ -48,6 +48,7 @@ import SeccionPerfil from '../../components/ajustes/SeccionPerfil';
 import { puedeColaborar } from '../../components/colaboradores/piezas';
 import { FUNCIONES } from '../../config/funciones';
 import SeccionUso from '../../components/ajustes/SeccionUso';
+import EliminarCuenta from '../../components/ajustes/EliminarCuenta';
 import SeccionAnalisisAutomatico from '../../components/ajustes/SeccionAnalisisAutomatico';
 import SeccionEtiquetasAutomaticas from '../../components/ajustes/SeccionEtiquetasAutomaticas';
 import SeccionChangelog from '../../components/ajustes/SeccionChangelog';
@@ -1014,6 +1015,8 @@ export default function SettingsScreen() {
                     Cerrar sesión
                   </Text>
                 </TouchableOpacity>
+
+                <EliminarCuenta />
               </View>
             </GlassCard>
           ) : (
@@ -1070,8 +1073,8 @@ export default function SettingsScreen() {
              se prueba sin que nadie le ofrezca un plan. ── */}
         {/* Nombre y usuario: con eso te encuentran para colaborar. */}
         {FUNCIONES.colaboraciones && isConnected && puedeColaborar(connectedUser) ? <SeccionPerfil /> : null}
-        {isConnected && /^beta$/i.test(connectedUser?.user_type || '') ? <SeccionPlan /> : null}
-        <SeccionUso />
+        {FUNCIONES.compras && isConnected && /^beta$/i.test(connectedUser?.user_type || '') ? <SeccionPlan /> : null}
+        {FUNCIONES.uso ? <SeccionUso /> : null}
         {/* Lo mismo que tocar el ojo en cada post, sin tocarlo. */}
         <SeccionAnalisisAutomatico />
         {/* Qué etiqueta el servidor solo; sin detectores para la cuenta, no aparece. */}
