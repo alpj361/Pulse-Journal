@@ -162,13 +162,15 @@ export default function TarjetaNoticia({ card, onPress, onEntidad, onCongreso, s
                   ev.stopPropagation();
                   onEntidad?.(e);
                 }}
+                disabled={!onEntidad}
                 style={({ pressed }) => ({ opacity: pressed ? 0.5 : 1, marginRight: 14 })}
               >
                 <Text
                   style={{
                     fontSize: 12.5,
                     color: p.tinta,
-                    textDecorationLine: 'underline',
+                    // Sin ficha que abrir, el nombre se lee como texto y no como enlace.
+                    textDecorationLine: onEntidad ? 'underline' : 'none',
                     textDecorationColor: `${p.tinta}55`,
                   }}
                 >

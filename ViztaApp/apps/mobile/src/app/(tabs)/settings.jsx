@@ -46,6 +46,7 @@ import { Avatar, AvatarBuilderModal } from '../../components/avatar';
 import SeccionPlan from '../../components/ajustes/SeccionPlan';
 import SeccionPerfil from '../../components/ajustes/SeccionPerfil';
 import { puedeColaborar } from '../../components/colaboradores/piezas';
+import { FUNCIONES } from '../../config/funciones';
 import SeccionUso from '../../components/ajustes/SeccionUso';
 import SeccionAnalisisAutomatico from '../../components/ajustes/SeccionAnalisisAutomatico';
 import SeccionEtiquetasAutomaticas from '../../components/ajustes/SeccionEtiquetasAutomaticas';
@@ -961,7 +962,8 @@ export default function SettingsScreen() {
                   </Text>
                 )}
 
-                {/* Unlocked */}
+                {/* Unlocked. La lista nombra el wiki y el Codex: sin espacios no se muestra. */}
+                {FUNCIONES.espacios ? (
                 <View style={{
                   backgroundColor: 'rgba(28,43,34,0.04)',
                   borderRadius: 12,
@@ -984,6 +986,7 @@ export default function SettingsScreen() {
                     <Text style={{ fontSize: 13, color: INK.body, marginLeft: 6 }}>Codex de documentos</Text>
                   </View>
                 </View>
+                ) : null}
 
                 <TouchableOpacity
                   onPress={() => {
@@ -1066,7 +1069,7 @@ export default function SettingsScreen() {
              cuenta, o con una cuenta Alpha— no ve nada que comprar: la app
              se prueba sin que nadie le ofrezca un plan. ── */}
         {/* Nombre y usuario: con eso te encuentran para colaborar. */}
-        {isConnected && puedeColaborar(connectedUser) ? <SeccionPerfil /> : null}
+        {FUNCIONES.colaboraciones && isConnected && puedeColaborar(connectedUser) ? <SeccionPerfil /> : null}
         {isConnected && /^beta$/i.test(connectedUser?.user_type || '') ? <SeccionPlan /> : null}
         <SeccionUso />
         {/* Lo mismo que tocar el ojo en cada post, sin tocarlo. */}

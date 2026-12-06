@@ -19,6 +19,7 @@ import {
   useLugarHidratado,
 } from '../../state/ultimoLugarStore';
 import { EV, evento, identificar } from '../../utils/analitica';
+import { FUNCIONES } from '../../config/funciones';
 
 // ─── Medidas ──────────────────────────────────────────────────────────────────
 const ORB_SIZE = 68;
@@ -243,7 +244,8 @@ export default function TabsLayout() {
     arrancado.current = true;
 
     const lugar = iniciarRestauracion();
-    if (lugar && EN_CODEX.includes(lugar.tipo)) router.navigate('/codex');
+    // Con los espacios apagados no hay Codex al que volver.
+    if (FUNCIONES.espacios && lugar && EN_CODEX.includes(lugar.tipo)) router.navigate('/codex');
   }, [hidratado, iniciarRestauracion, router]);
 
   // Lo que ocupa el orbe con sus márgenes. El feed corre por debajo de él; las

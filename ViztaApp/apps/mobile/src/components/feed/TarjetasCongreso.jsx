@@ -595,11 +595,13 @@ function Nombre({ nombre, extra, tinta, onEntidad, fuerte = false }) {
         ev.stopPropagation();
         onEntidad?.(nombre);
       }}
+      disabled={!onEntidad}
       hitSlop={{ top: 6, bottom: 6 }}
-      accessibilityRole="link"
+      accessibilityRole={onEntidad ? 'link' : 'text'}
       style={({ pressed }) => ({ opacity: pressed ? 0.5 : 1 })}
     >
-      <Text style={{ fontSize: fuerte ? 14 : 12.5, fontWeight: fuerte ? '600' : '400', color: tinta, textDecorationLine: 'underline', textDecorationColor: `${tinta}55` }}>
+      {/* Sin ficha que abrir, el nombre se lee como texto y no como enlace. */}
+      <Text style={{ fontSize: fuerte ? 14 : 12.5, fontWeight: fuerte ? '600' : '400', color: tinta, textDecorationLine: onEntidad ? 'underline' : 'none', textDecorationColor: `${tinta}55` }}>
         {nombre}
         {extra ? <Text style={{ textDecorationLine: 'none', color: INK.faint, fontWeight: '400' }}>{` · ${extra}`}</Text> : null}
       </Text>

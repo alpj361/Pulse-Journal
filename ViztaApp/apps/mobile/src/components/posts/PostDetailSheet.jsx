@@ -20,6 +20,7 @@ import Animated, {
 import { X, Eye, ExternalLink, Play, Plus, Check, Fingerprint } from 'lucide-react-native';
 import { INK, MOTION, RADIUS } from '../theme';
 import { PAPEL } from '../codex/Papel';
+import { FUNCIONES } from '../../config/funciones';
 import { MONO } from '../codex/mono';
 import { TYPE_ACCENT, normalizeTipo } from '../codex/tipos';
 import ItemDetailSheet from '../codex/ItemDetailSheet';
@@ -477,7 +478,8 @@ function HojaPost({ post, onClose, onActualizado, topInset = 0, bottomInset = 0,
   const guardarHecho = async (hecho) => {
     if (ocupado || muestra || soloLectura) return;
     if (hecho.fact_id) {
-      abrirEnCodex({ id: hecho.fact_id });
+      // Ya guardado: abre su ficha, si las fichas están disponibles.
+      if (FUNCIONES.fichas) abrirEnCodex({ id: hecho.fact_id });
       return;
     }
     setOcupado(`hecho:${hecho.texto}`);
@@ -604,7 +606,7 @@ function HojaPost({ post, onClose, onActualizado, topInset = 0, bottomInset = 0,
       relaciones={vistaReal === 'organizado' ? [] : relaciones.filter((r) => r.a === mencionElegida.texto || r.b === mencionElegida.texto)}
       menciones={menciones}
       ocupado={ocupado}
-      onAbrir={abrirEnCodex}
+      onAbrir={FUNCIONES.fichas ? abrirEnCodex : null}
       onMas={conectar}
       detalle={mencionElegida.detalle || detalles[mencionElegida.texto]?.datos || null}
       buscando={!!detalles[mencionElegida.texto]?.cargando}
@@ -1158,7 +1160,7 @@ function FichaMencion({
         </View>
       </View>
 
-      {mencion.codex ? (
+      {mencion.codex && onAbrir ? (
         <Pressable
           onPress={() => onAbrir(mencion.codex)}
           hitSlop={8}
@@ -1208,7 +1210,7 @@ function FichaMencion({
         </AccionTexto>
       ) : null}
 
-      {candidatos.length ? (
+      {candidatos.length && onAbrir ? (
         <View style={{ marginTop: 12 }}>
           <Text style={{ fontFamily: MONO, fontSize: 11.5, color: TENUE, marginBottom: 6 }}>
             en tu Codex hay varios con este nombre

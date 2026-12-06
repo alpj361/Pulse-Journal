@@ -386,8 +386,8 @@ export function IniciativaDeNota({ item, onAbrir, onEntidad }) {
         {ponentes.length ? (
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', columnGap: 12, rowGap: 6, marginTop: 12 }}>
             {ponentes.slice(0, 5).map((p) => (
-              <Pressable key={p.nombre} onPress={(ev) => { ev.stopPropagation(); onEntidad?.(p.nombre); }} accessibilityRole="link" hitSlop={{ top: 6, bottom: 6 }}>
-                <Text style={{ fontSize: 12.5, color: TINTA, textDecorationLine: 'underline', textDecorationColor: `${TINTA}55` }}>
+              <Pressable key={p.nombre} onPress={(ev) => { ev.stopPropagation(); onEntidad?.(p.nombre); }} disabled={!onEntidad} accessibilityRole={onEntidad ? 'link' : 'text'} hitSlop={{ top: 6, bottom: 6 }}>
+                <Text style={{ fontSize: 12.5, color: TINTA, textDecorationLine: onEntidad ? 'underline' : 'none', textDecorationColor: `${TINTA}55` }}>
                   {p.nombre}{p.bloque ? <Text style={{ color: INK.faint, textDecorationLine: 'none' }}>{` · ${p.bloque}`}</Text> : null}
                 </Text>
               </Pressable>

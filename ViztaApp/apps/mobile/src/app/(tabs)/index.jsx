@@ -86,11 +86,10 @@ import { alTocarAvisoDeColab } from '../../utils/notificaciones';
 import { puedeColaborar, TONO as TONO_COLAB } from '../../components/colaboradores/piezas';
 import { usePulseConnectionStore } from '../../state/pulseConnectionStore';
 import { useUltimoLugarStore, useRecordarLugar } from '../../state/ultimoLugarStore';
+import { FUNCIONES } from '../../config/funciones';
 
 /** Lo único que el feed puede borrar del registro de «dónde me quedé». */
 const TIPOS_MAPA = ['mapa'];
-// El mapa queda oculto mientras se decide qué hacer con él. El código sigue; para volver, `true`.
-const MAPA_VISIBLE = false;
 
 /** El ámbar de los puntos del mapa. No es un color nuevo: es el mismo acento
  *  que ya usa la app, puesto donde hacía falta que algo no fuera tinta. */
@@ -531,8 +530,8 @@ function NewsCardModal({ card, onClose }) {
                 </Text>
                 <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center' }}>
                   {card.entidades.map((e, i) => (
-                    <TouchableOpacity key={i} onPress={() => setEntityName(e)} activeOpacity={0.6} style={{ marginRight: 16, marginBottom: 8 }}>
-                      <Text style={{ fontSize: 14, color: p.tinta, textDecorationLine: 'underline', textDecorationColor: `${p.tinta}55` }}>
+                    <TouchableOpacity key={i} onPress={() => setEntityName(e)} disabled={!FUNCIONES.fichas} activeOpacity={0.6} style={{ marginRight: 16, marginBottom: 8 }}>
+                      <Text style={{ fontSize: 14, color: p.tinta, textDecorationLine: FUNCIONES.fichas ? 'underline' : 'none', textDecorationColor: `${p.tinta}55` }}>
                         {e}
                       </Text>
                     </TouchableOpacity>
@@ -663,10 +662,11 @@ export default function Index() {
   const [viendoMapa, setViendoMapa] = useState(false);
   // El mapa, por ahora, solo para alfa y admin.
   const puedeMapa = usePulseConnectionStore((s) => puedeVerMapa(s.connectedUser));
-  const conMapa = MAPA_VISIBLE && puedeMapa;
+  const conMapa = FUNCIONES.mapa && puedeMapa;
   const [viendoColaboradores, setViendoColaboradores] = useState(false);
   // Colaboradores es de la beta: con sesión y rol alfa, beta o admin.
-  const colabora = usePulseConnectionStore((s) => puedeColaborar(s.connectedUser));
+  const puedeColab = usePulseConnectionStore((s) => puedeColaborar(s.connectedUser));
+  const colabora = FUNCIONES.colaboraciones && puedeColab;
   // Tocar un aviso de Colaboraciones (te escribió, encontró algo) abre los avisos.
   const [colabEnAvisos, setColabEnAvisos] = useState(false);
   useEffect(() => {
@@ -917,7 +917,7 @@ export default function Index() {
       <NewsCardModal card={selectedCard} onClose={() => setSelectedCard(null)} />
       <NotaCongreso item={notaCongreso} onClose={() => setNotaCongreso(null)} />
       <AjustarFeed visible={ajustandoFeed} cards={hotTopics} bottomInset={insets.bottom} onClose={() => setAjustandoFeed(false)} />
-      {entityModal && (
+      {FUNCIONES.fichas && entityModal && (
         <EntityWikiModal entityName={entityModal} onClose={() => setEntityModal(null)} />
       )}
 
@@ -970,8 +970,8 @@ export default function Index() {
             <View style={{ flexDirection: "row", alignItems: "center", gap: 14 }}>
               {conMapa ? <Mundito size={30} onPress={() => setViendoMapa(true)} /> : null}
 
-              {/* La biblioteca, donde estaba el mapa mientras este sigue oculto. */}
-              {!conMapa ? (
+              {/* La biblioteca (el Codex), donde estaba el mapa mientras este sigue oculto. */}
+              {FUNCIONES.espacios && !conMapa ? (
                 <Pressable
                   onPress={() => router.navigate('/codex')}
                   hitSlop={10}
@@ -984,7 +984,7 @@ export default function Index() {
               ) : null}
 
               {/* Espacios: el ícono queda puesto, todavía no lleva a ningún lado. */}
-              {!conMapa ? (
+              {FUNCIONES.espacios && !conMapa ? (
                 <View accessible accessibilityLabel="Espacios">
                   <BoxIcon size={23} color={TONO_COLAB.verde} strokeWidth={2} />
                 </View>
@@ -1144,14 +1144,14 @@ export default function Index() {
                           };
                           // Las iniciativas van con la misma tarjeta que en su registro.
                           return claseDe(item) === "iniciativa" ? (
-                            <IniciativaDeNota key={item.id} item={item} onAbrir={abrir} onEntidad={(e) => setEntityModal(e)} />
+                            <IniciativaDeNota key={item.id} item={item} onAbrir={abrir} onEntidad={FUNCIONES.fichas ? (e) => setEntityModal(e) : undefined} />
                           ) : (
                             <ItemCongreso
                               key={item.id}
                               item={item}
                               ultimo={i === lista.length - 1}
                               onPress={abrir}
-                              onEntidad={(e) => setEntityModal(e)}
+                              onEntidad={FUNCIONES.fichas ? (e) => setEntityModal(e) : undefined}
                             />
                           );
                         })}
@@ -1191,7 +1191,7 @@ export default function Index() {
                     evento(EV.FEED_NOTICIA_ABIERTA, { tema: temaDe(categoriaDe(card)) });
                     setSelectedCard(card);
                   }}
-                  onEntidad={(e) => setEntityModal(e)}
+                  onEntidad={FUNCIONES.fichas ? (e) => setEntityModal(e) : undefined}
                   onCongreso={
                     esDelCongreso(card)
                       ? () => {
@@ -1330,7 +1330,7 @@ export default function Index() {
         />
       ) : null}
 
-      {viendoColaboradores ? (
+      {viendoColaboradores && colabora ? (
         <ColaboradoresSheet
           inicial={colabEnAvisos ? 'avisos' : null}
           onClose={() => {

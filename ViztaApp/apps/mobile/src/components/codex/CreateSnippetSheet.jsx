@@ -65,6 +65,7 @@ import GrabadorVoz from './GrabadorVoz';
 import Pista from '../Pista';
 import { usePistasStore, PISTA } from '../../state/pistasStore';
 import ItemDetailSheet from './ItemDetailSheet';
+import { FUNCIONES } from '../../config/funciones';
 import DecidirMencion from './DecidirMencion';
 import useVeredictos from './useVeredictos';
 import { toque, roce, falla } from '../../utils/haptics';
@@ -1811,7 +1812,8 @@ export default function CreateSnippetSheet({
   };
 
   // La ficha del Codex. Ver dónde se usa: puede colgar de la hoja o del espacio.
-  const ficha = itemAbierto ? (
+  // Con las fichas apagadas, tocar una mención no abre nada.
+  const ficha = FUNCIONES.fichas && itemAbierto ? (
     <ItemDetailSheet
       item={itemVivo}
       creando={!!itemAbierto._nuevo}
@@ -2579,7 +2581,7 @@ export default function CreateSnippetSheet({
           {/* Dónde se guarda: en un espacio, y si va como una de sus
               historias. Abierta una historia, la casilla viene marcada:
               desmarcarla la deja como una nota normal del espacio. */}
-          {enNotas && pagina === NOTA ? (
+          {FUNCIONES.espacios && enNotas && pagina === NOTA ? (
             <Glifo
               Icono={Layers}
               activo={Boolean(principalDe || (espacioDestino && (!editandoId || espacioDestino.marcar)))}
@@ -2605,7 +2607,7 @@ export default function CreateSnippetSheet({
               sobreTeclado,
             ]}
           >
-          {pagina === NOTA && seleccionado.length >= 2 ? (
+          {FUNCIONES.fichas && pagina === NOTA && seleccionado.length >= 2 ? (
             <Animated.View entering={FadeInDown.duration(220).springify().damping(20)}>
               <Pressable
                 onPress={() => {

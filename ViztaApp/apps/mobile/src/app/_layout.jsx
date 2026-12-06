@@ -9,6 +9,7 @@ import { AppState } from 'react-native';
 import { useQuery } from '@tanstack/react-query';
 import { solicitudesOAuth } from '../components/colaboradores/api';
 import { puedeColaborar } from '../components/colaboradores/piezas';
+import { FUNCIONES } from '../config/funciones';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { QueryClient } from '@tanstack/react-query';
 import { PersistQueryClientProvider } from '@tanstack/react-query-persist-client';
@@ -107,7 +108,7 @@ function AbrirAutorizacion() {
 function EsperarAutorizacion() {
   const router = useRouter();
   const usuario = usePulseConnectionStore((s) => s.connectedUser);
-  const puede = puedeColaborar(usuario);
+  const puede = FUNCIONES.colaboraciones && puedeColaborar(usuario);
   const [activa, setActiva] = useState(AppState.currentState === 'active');
   useEffect(() => {
     const sub = AppState.addEventListener('change', (e) => setActiva(e === 'active'));
