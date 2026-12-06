@@ -6,6 +6,7 @@ import { ArrowUpRight, X } from 'lucide-react-native';
 import { INK } from '../theme';
 import { supabase } from '../../utils/supabase';
 import ItemDetailSheet from '../codex/ItemDetailSheet';
+import { FUNCIONES } from '../../config/funciones';
 import { TYPE_ACCENT, normalizeTipo } from '../codex/tipos';
 import { diaCorto, seccionDe, titular, traerMencionados, traerNota } from './congreso';
 import { AFavor, Camino, ETAPA, Origen, RAYA, Rotulo, TINTA, Titulo, cabezaDe, monto, rotuloDe } from './TarjetasCongreso';
@@ -139,7 +140,7 @@ export default function NotaCongreso({ item, onClose }) {
               </View>
             ) : null}
 
-            {mencionados.length ? (
+            {FUNCIONES.fichas && mencionados.length ? (
               <View style={{ marginTop: 20, paddingTop: 16, borderTopWidth: 1, borderTopColor: RAYA }}>
                 <Rotulo color={INK.faint}>EN TU CODEX</Rotulo>
                 <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 4 }}>

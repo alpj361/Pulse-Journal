@@ -19,6 +19,7 @@ import {
   useLugarHidratado,
 } from '../../state/ultimoLugarStore';
 import { EV, evento, identificar } from '../../utils/analitica';
+import { FUNCIONES } from '../../config/funciones';
 
 // ─── Medidas ──────────────────────────────────────────────────────────────────
 const ORB_SIZE = 68;
@@ -243,7 +244,8 @@ export default function TabsLayout() {
     arrancado.current = true;
 
     const lugar = iniciarRestauracion();
-    if (lugar && EN_CODEX.includes(lugar.tipo)) router.navigate('/codex');
+    // Con los espacios apagados no hay Codex al que volver.
+    if (FUNCIONES.espacios && lugar && EN_CODEX.includes(lugar.tipo)) router.navigate('/codex');
   }, [hidratado, iniciarRestauracion, router]);
 
   // Lo que ocupa el orbe con sus márgenes. El feed corre por debajo de él; las
@@ -266,7 +268,11 @@ export default function TabsLayout() {
         <Tabs.Screen name="index" options={{ title: 'Feed' }} />
         <Tabs.Screen name="orbit" options={{ title: 'Orbit', sceneStyle: { backgroundColor: 'transparent', ...reservado } }} />
         <Tabs.Screen name="codex" options={{ title: 'Codex', sceneStyle: { backgroundColor: 'transparent', ...reservado } }} />
-        <Tabs.Screen name="settings" options={{ title: 'Ajustes', sceneStyle: { backgroundColor: 'transparent', ...reservado } }} />
+        {/* Ajustes corre por debajo del orbe, como el feed: con el espacio
+            reservado la página terminaba en seco a la altura del orbe y lo
+            que seguía quedaba cortado. Su propio margen de abajo deja subir
+            lo último por encima. */}
+        <Tabs.Screen name="settings" options={{ title: 'Ajustes' }} />
       </Tabs>
     </View>
   );
