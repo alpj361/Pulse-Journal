@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
- * Arma el borrador de fichas. No escribe en el Codex ni en los conjuntos.
- * Uso: node scripts/codex-candidatos-2027/armar-borrador.mjs
+ * Armado anterior, a partir de notas ya escritas.
+ * La pasada vigente es capa1.mjs (Wikipedia, Commons y Congreso por HTTP).
+ * Uso histórico: node scripts/codex-candidatos-2027/armar-borrador.mjs
  *
  * Lee data/roster.json, data/cruce-codex.json y data/fuentes-verificadas.json.
  * Para quien no tiene un dato en esas fuentes, la celda queda vacía.
