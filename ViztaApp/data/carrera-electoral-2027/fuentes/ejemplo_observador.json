@@ -1,0 +1,241 @@
+{
+  "observador": {
+    "nombre": "Carrera Electoral 2027 — Guatemala",
+    "espacio": "Carrera Electoral 2027",
+    "corte": "2026-12-05",
+    "fuentes_habilitadas": [
+      "noticias",
+      "trending_tweets",
+      "congreso_items",
+      "iniciativas",
+      "pc_items",
+      "documentos_tse"
+    ],
+    "tablas": [
+      "partidos",
+      "candidaturas",
+      "asambleas",
+      "calendario_tse",
+      "resoluciones_tse",
+      "impugnaciones",
+      "financiamiento",
+      "legislacion",
+      "senales"
+    ]
+  },
+  "partidos": [
+    {
+      "id_tse": "GN",
+      "nombre": "FIRMES",
+      "nombre_anterior": "Revolución",
+      "tipo": "partido",
+      "estado_tse": "vigente",
+      "secretario_general_tse": "Elmer Joel Ramos y Ramos",
+      "afiliados": 31658,
+      "fecha_dato": "2026-11-30",
+      "fuente_url": "https://tse.org.gt/images/descargas/LPP30112026.pdf",
+      "nivel_verificacion": "documento_oficial",
+      "fecha_consulta": "2026-12-05"
+    },
+    {
+      "id_tse": "GÑ",
+      "nombre": "DIGNIDAD",
+      "tipo": "partido",
+      "estado_tse": "vigente",
+      "secretario_general_tse": "Gabriel Romero Pérez",
+      "afiliados": 29821,
+      "fecha_dato": "2026-11-30",
+      "fuente_url": "https://tse.org.gt/images/descargas/LPP30112026.pdf",
+      "nivel_verificacion": "documento_oficial",
+      "fecha_consulta": "2026-12-05"
+    },
+    {
+      "id_tse": "GP",
+      "nombre": "SOMOS DIGNIDAD GUATEMALA",
+      "siglas": "SDG",
+      "tipo": "comite_pro_formacion",
+      "estado_tse": "en formación",
+      "afiliados": 31547,
+      "fecha_dato": "2026-11-30",
+      "fuente_url": "https://tse.org.gt/images/descargas/LC30112026.pdf",
+      "nivel_verificacion": "documento_oficial",
+      "fecha_consulta": "2026-12-05"
+    }
+  ],
+  "candidaturas": [
+    {
+      "persona": "María de los Ángeles Soberanis Aguirre de Rueda",
+      "partido": "CABAL",
+      "cargo": "presidencia",
+      "distrito": null,
+      "casilla": null,
+      "estado_proceso": "proclamada_asamblea",
+      "fecha_hecho": "2026-11-29",
+      "inscrita_tse": false,
+      "fuentes": [
+        "https://www.infobae.com/guatemala/2026/11/30/elecciones-guatemala-2027-cabal-proclama-binomio-presidencial-y-lista-de-diputados-con-senalamientos-de-corrupcion-y-sanciones-internacionales/",
+        "https://www.lared1061.com/posts/cabal-oficializa-binomio-presidencial-y-primeras-casillas-al-congreso"
+      ],
+      "nivel_verificacion": "corroborado_2_medios",
+      "fecha_consulta": "2026-12-05"
+    },
+    {
+      "persona": "Mynor René Cordón y Cordón",
+      "partido": "CABAL",
+      "cargo": "vicepresidencia",
+      "estado_proceso": "proclamada_asamblea",
+      "fecha_hecho": "2026-11-29",
+      "inscrita_tse": false,
+      "fuentes": [
+        "https://www.infobae.com/guatemala/2026/11/30/elecciones-guatemala-2027-cabal-proclama-binomio-presidencial-y-lista-de-diputados-con-senalamientos-de-corrupcion-y-sanciones-internacionales/",
+        "https://www.lared1061.com/posts/cabal-oficializa-binomio-presidencial-y-primeras-casillas-al-congreso"
+      ],
+      "nivel_verificacion": "corroborado_2_medios",
+      "fecha_consulta": "2026-12-05"
+    },
+    {
+      "persona": "Ivanna María Luján Padilla",
+      "partido": "TODOS",
+      "cargo": "diputacion_distrital",
+      "distrito": "Guatemala",
+      "casilla": 1,
+      "estado_proceso": "proclamada_asamblea",
+      "fecha_hecho": "2026-11-28/29 (fuentes difieren)",
+      "diputado_actual": true,
+      "inscrita_tse": false,
+      "fuentes": [
+        "https://www.tn23.tv/partido-todos-proclamo-candidatos/",
+        "https://lahora.gt/nacionales/hloarca/2026/12/01/reciclaje-politico-todos-lanza-a-ex-semilla-y-a-ex-vamos-en-casillas-metropolitanas/"
+      ],
+      "nivel_verificacion": "corroborado_2_medios",
+      "fecha_consulta": "2026-12-05"
+    }
+  ],
+  "asambleas": [
+    {
+      "partido": "CABAL",
+      "tipo": "nacional",
+      "fecha": "2026-11-29",
+      "estado": "realizada",
+      "resultado": "binomio + Listado Nacional casillas 1–6",
+      "fuentes": [
+        "https://www.lared1061.com/posts/cabal-oficializa-binomio-presidencial-y-primeras-casillas-al-congreso"
+      ],
+      "nivel_verificacion": "corroborado_2_medios"
+    },
+    {
+      "partido": "SERVIR",
+      "tipo": "nacional (proclamación)",
+      "fecha": "2026-12-05",
+      "estado": "programada",
+      "resultado": null,
+      "fuentes": [
+        "https://www.publinews.gt/noticias/2026/12/04/servir-celebrara-su-asamblea-nacional-de-proclamacion-este-sabado-5-de-diciembre/",
+        "https://www.prensalibre.com/guatemala/politica/elecciones-2027-al-menos-13-partidos-presentaran-a-candidatos-presidenciales-antes-de-terminar-el-ano/"
+      ],
+      "nivel_verificacion": "corroborado_2_medios"
+    },
+    {
+      "partido": "RAÍCES",
+      "tipo": "nacional",
+      "fecha": "s/d (publicado 2026-11-23)",
+      "estado": "realizada",
+      "resultado": "Román Castellanos electo secretario general (88 votos, según el medio); el TSE aún registra a Samuel Andrés Pérez Álvarez al 30/11",
+      "fuentes": [
+        "https://infobae.com/guatemala/2026/11/23/el-nuevo-secretario-general-de-raices-y-la-estrategia-del-partido-guatemalteco-para-competir-en-las-presidenciales-de-2027/"
+      ],
+      "nivel_verificacion": "un_medio"
+    }
+  ],
+  "calendario_tse": "ver ejemplo_observador_calendario_tse.csv (15 hitos)",
+  "convocatorias_tse": [
+    {
+      "tema": "Convocatoria ciudadana para integrar las Juntas Electorales Departamentales",
+      "fecha_inicio": "2026-12-04",
+      "fecha_fin": "2026-12-11",
+      "detalle": "5 integrantes por departamento (3 titulares, 2 suplentes), ad honorem; las JED nombran después a las Juntas Electorales Municipales",
+      "fuentes": [
+        "https://www.prensalibre.com/guatemala/politica/elecciones-generales-2027-tse-convoca-a-interesados-en-integrar-juntas-electorales-departamentales/",
+        "https://www.infobae.com/guatemala/2026/12/04/el-tribunal-electoral-abre-la-convocatoria-para-integrar-juntas-electorales-departamentales-de-guatemala-rumbo-a-los-comicios-de-2027/"
+      ],
+      "nivel_verificacion": "corroborado_2_medios"
+    }
+  ],
+  "resoluciones_tse": [
+    {
+      "numero": "SRC-R-151-2026",
+      "fecha": "2026-10-09",
+      "fecha_notificacion": "2026-10-16",
+      "organo": "Tribunal Supremo Electoral",
+      "sujeto": "URNG-MAIZ",
+      "tipo": "sancion_financiamiento",
+      "decision": "Amonestación pública",
+      "motivo": "Auditoría APP-019-2025 al financiamiento del proceso electoral 2023 (7 hallazgos)",
+      "fuente_url": "https://tse.org.gt/images/Sanciones2026/resolucion_05112026.pdf",
+      "nivel_verificacion": "documento_oficial",
+      "fecha_consulta": "2026-12-05"
+    }
+  ],
+  "impugnaciones": [],
+  "financiamiento": [
+    {
+      "concepto": "Asignación del Congreso para el proceso electoral 2027 (Decreto 32-2026)",
+      "monto_q": 1970000000,
+      "detalle": "Incluye Q50 M para voto en el extranjero; aparte Q293.2 M de funcionamiento y Q20 M de deuda política; el TSE había pedido Q2,776 M",
+      "fecha": "2026-11-25",
+      "fuente_url": "https://lahora.gt/nacionales/kmonzon/2026/11/26/elecciones-2027-esto-fue-lo-que-el-congreso-asigno-al-voto-en-el-extranjero-now/",
+      "nivel_verificacion": "un_medio"
+    },
+    {
+      "concepto": "Total asignado al TSE en el Decreto 32-2026",
+      "monto_q": 2333251302,
+      "fecha": "2026-11-26",
+      "fuente_url": "https://www.prensalibre.com/guatemala/politica/veto-al-presupuesto-2027-podria-afectar-recursos-para-las-elecciones-generales-advierte-el-tse/",
+      "nivel_verificacion": "un_medio"
+    },
+    {
+      "concepto": "Estado del presupuesto 2027",
+      "detalle": "El Ejecutivo anunció veto (26-nov); el 3-dic el presidente instruyó trasladar fondos al TSE; el Congreso aplazó a enero la discusión del veto (estimación: 14–15 ene). Si no hay presupuesto aprobado, rige el de 2026 desde el 1-ene.",
+      "fecha": "2026-12-04",
+      "fuentes": [
+        "https://www.prensalibre.com/guatemala/politica/presidente-bernardo-arevalo-ordena-traslado-de-fondos-al-tse-para-las-elecciones-del-2027/",
+        "https://agn.gt/congreso-aplaza-discusion-del-veto-presupuestario-para-enero"
+      ],
+      "nota": "AGN = voz oficial del Ejecutivo, no verificación independiente",
+      "nivel_verificacion": "medio + voz_oficial"
+    }
+  ],
+  "legislacion": [
+    {
+      "tipo": "decreto",
+      "numero": "32-2026",
+      "tema": "Presupuesto General 2027",
+      "vinculo_electoral": "asignación TSE",
+      "estado": "aprobado por el Congreso; veto anunciado; discusión del veto aplazada a enero",
+      "fuentes": [
+        "https://canalantigua.tv/2026/12/04/arevalo-ya-tiene-el-decreto-sobre-presupuesto-2027-que-implica-su-veto/",
+        "https://agn.gt/congreso-aplaza-discusion-del-veto-presupuestario-para-enero"
+      ]
+    }
+  ],
+  "padron": [
+    {
+      "fecha_dato": "2026-11-16",
+      "empadronados": 10330995,
+      "mujeres": 5557817,
+      "hombres": 4773178,
+      "exterior_eeuu": 96832,
+      "fuente_url": "https://tse.org.gt/comunicacion/noticias/tse-avanza-en-empadronamiento-de-ciudadanos-para-las-elecciones-generales-2027",
+      "nivel_verificacion": "documento_oficial"
+    }
+  ],
+  "senales": [
+    {
+      "tipo": "red_social",
+      "texto": "Supuesto binomio UNE «Torres / Carlos Raúl Morales» (página de Facebook)",
+      "clasificacion_wardle": "posible contexto falso (contenido de 2019 reciclado); sin prueba de intención",
+      "usar_como": "pista, no fuente",
+      "estado": "no_verificado"
+    }
+  ]
+}

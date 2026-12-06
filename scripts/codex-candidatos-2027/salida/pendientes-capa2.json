@@ -1,0 +1,1578 @@
+{
+  "generado": "2026-12-06",
+  "capa": 1,
+  "firecrawl": 0,
+  "exa": 0,
+  "personas": 114,
+  "mejoraron": 5,
+  "pendientes_capa2": 109,
+  "por_fuente": {
+    "wikipedia": 5
+  },
+  "congreso": {
+    "intentos": 1,
+    "leidos": 0,
+    "bloqueados": 1
+  },
+  "homonimos": 55,
+  "mejoras": [
+    {
+      "persona": "Neto Bran",
+      "fuentes": [
+        "wikipedia"
+      ]
+    },
+    {
+      "persona": "Armando Damián Castillo Alvarado",
+      "fuentes": [
+        "wikipedia"
+      ]
+    },
+    {
+      "persona": "Carlos Pineda",
+      "fuentes": [
+        "wikipedia"
+      ]
+    },
+    {
+      "persona": "Shirley Rivera",
+      "fuentes": [
+        "wikipedia"
+      ]
+    },
+    {
+      "persona": "Jazmín de la Vega",
+      "fuentes": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "pendientes": [
+    {
+      "persona": "María de los Ángeles Soberanis Aguirre de Rueda",
+      "partido": "CABAL",
+      "cargo": "presidencia",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://www.infobae.com/guatemala/2026/11/30/elecciones-guatemala-2027-cabal-proclama-binomio-presidencial-y-lista-de-diputados-con-senalamientos-de-corrupcion-y-sanciones-internacionales/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"María de los Ángeles Soberanis Aguirre de Rueda\" CABAL Guatemala",
+        "\"María de los Ángeles Soberanis Aguirre de Rueda\" CABAL diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Mynor René Cordón y Cordón",
+      "partido": "CABAL",
+      "cargo": "vicepresidencia",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://www.infobae.com/guatemala/2026/11/30/elecciones-guatemala-2027-cabal-proclama-binomio-presidencial-y-lista-de-diputados-con-senalamientos-de-corrupcion-y-sanciones-internacionales/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Mynor René Cordón y Cordón\" CABAL Guatemala",
+        "\"Mynor René Cordón y Cordón\" CABAL diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Luis Fernando Aguirre Estrada",
+      "partido": "CABAL",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "1",
+      "fuente_proclamacion": "https://www.infobae.com/guatemala/2026/11/30/elecciones-guatemala-2027-cabal-proclama-binomio-presidencial-y-lista-de-diputados-con-senalamientos-de-corrupcion-y-sanciones-internacionales/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Luis Fernando Aguirre Estrada\" CABAL Listado Nacional",
+        "\"Luis Fernando Aguirre Estrada\" CABAL diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Selvin Boanerges García",
+      "partido": "CABAL",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "2",
+      "fuente_proclamacion": "https://www.infobae.com/guatemala/2026/11/30/elecciones-guatemala-2027-cabal-proclama-binomio-presidencial-y-lista-de-diputados-con-senalamientos-de-corrupcion-y-sanciones-internacionales/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Selvin Boanerges García\" CABAL Listado Nacional",
+        "\"Selvin Boanerges García\" CABAL diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Herman Echeverría",
+      "partido": "CABAL",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "3",
+      "fuente_proclamacion": "https://www.infobae.com/guatemala/2026/11/30/elecciones-guatemala-2027-cabal-proclama-binomio-presidencial-y-lista-de-diputados-con-senalamientos-de-corrupcion-y-sanciones-internacionales/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Herman Echeverría\" CABAL Listado Nacional",
+        "\"Herman Echeverría\" CABAL diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Nery René Mazariegos",
+      "partido": "CABAL",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "4",
+      "fuente_proclamacion": "https://www.infobae.com/guatemala/2026/11/30/elecciones-guatemala-2027-cabal-proclama-binomio-presidencial-y-lista-de-diputados-con-senalamientos-de-corrupcion-y-sanciones-internacionales/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Nery René Mazariegos\" CABAL Listado Nacional",
+        "\"Nery René Mazariegos\" CABAL diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Juan Ramón Rivas García",
+      "partido": "CABAL",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "5",
+      "fuente_proclamacion": "https://www.infobae.com/guatemala/2026/11/30/elecciones-guatemala-2027-cabal-proclama-binomio-presidencial-y-lista-de-diputados-con-senalamientos-de-corrupcion-y-sanciones-internacionales/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Juan Ramón Rivas García\" CABAL Listado Nacional",
+        "\"Juan Ramón Rivas García\" CABAL diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Johnny Josué Ayala",
+      "partido": "CABAL",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "6",
+      "fuente_proclamacion": "https://www.infobae.com/guatemala/2026/11/30/elecciones-guatemala-2027-cabal-proclama-binomio-presidencial-y-lista-de-diputados-con-senalamientos-de-corrupcion-y-sanciones-internacionales/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Johnny Josué Ayala\" CABAL Listado Nacional",
+        "\"Johnny Josué Ayala\" CABAL diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Ivanna María Luján Padilla",
+      "partido": "TODOS",
+      "cargo": "diputación distrital",
+      "distrito": "Guatemala",
+      "municipio": "",
+      "casilla": "1",
+      "fuente_proclamacion": "https://todos.gt/partido-todos-proclama-su-planilla-de-diputados-por-los-municipios-de-guatemala-rumbo-a-las-elecciones-de-2027/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Ivanna María Luján Padilla\" TODOS Guatemala",
+        "\"Ivanna María Luján Padilla\" TODOS diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Héctor Adolfo Aldana Reyes",
+      "partido": "TODOS",
+      "cargo": "diputación distrital",
+      "distrito": "Guatemala",
+      "municipio": "",
+      "casilla": "2",
+      "fuente_proclamacion": "https://todos.gt/partido-todos-proclama-su-planilla-de-diputados-por-los-municipios-de-guatemala-rumbo-a-las-elecciones-de-2027/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Héctor Adolfo Aldana Reyes\" TODOS Guatemala",
+        "\"Héctor Adolfo Aldana Reyes\" TODOS diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Erika Agustín",
+      "partido": "TODOS",
+      "cargo": "diputación distrital",
+      "distrito": "Guatemala",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://todos.gt/partido-todos-proclama-su-planilla-de-diputados-por-los-municipios-de-guatemala-rumbo-a-las-elecciones-de-2027/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Erika Agustín\" TODOS Guatemala",
+        "\"Erika Agustín\" TODOS diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "René Lobos",
+      "partido": "TODOS",
+      "cargo": "diputación distrital",
+      "distrito": "Guatemala",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://todos.gt/partido-todos-proclama-su-planilla-de-diputados-por-los-municipios-de-guatemala-rumbo-a-las-elecciones-de-2027/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"René Lobos\" TODOS Guatemala",
+        "\"René Lobos\" TODOS diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "David Díaz",
+      "partido": "TODOS",
+      "cargo": "diputación distrital",
+      "distrito": "Guatemala",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://todos.gt/partido-todos-proclama-su-planilla-de-diputados-por-los-municipios-de-guatemala-rumbo-a-las-elecciones-de-2027/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"David Díaz\" TODOS Guatemala",
+        "\"David Díaz\" TODOS diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Fidel Castro",
+      "partido": "TODOS",
+      "cargo": "diputación distrital",
+      "distrito": "Guatemala",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://todos.gt/partido-todos-proclama-su-planilla-de-diputados-por-los-municipios-de-guatemala-rumbo-a-las-elecciones-de-2027/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Fidel Castro\" TODOS Guatemala",
+        "\"Fidel Castro\" TODOS diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Gilberto Xuyá",
+      "partido": "TODOS",
+      "cargo": "diputación distrital",
+      "distrito": "Guatemala",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://todos.gt/partido-todos-proclama-su-planilla-de-diputados-por-los-municipios-de-guatemala-rumbo-a-las-elecciones-de-2027/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Gilberto Xuyá\" TODOS Guatemala",
+        "\"Gilberto Xuyá\" TODOS diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Marco Osorio",
+      "partido": "TODOS",
+      "cargo": "diputación distrital",
+      "distrito": "Guatemala",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://todos.gt/partido-todos-proclama-su-planilla-de-diputados-por-los-municipios-de-guatemala-rumbo-a-las-elecciones-de-2027/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Marco Osorio\" TODOS Guatemala",
+        "\"Marco Osorio\" TODOS diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Nora Franco",
+      "partido": "TODOS",
+      "cargo": "diputación distrital",
+      "distrito": "Guatemala",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://todos.gt/partido-todos-proclama-su-planilla-de-diputados-por-los-municipios-de-guatemala-rumbo-a-las-elecciones-de-2027/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Nora Franco\" TODOS Guatemala",
+        "\"Nora Franco\" TODOS diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Marisol Romero",
+      "partido": "TODOS",
+      "cargo": "diputación distrital",
+      "distrito": "Guatemala",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://todos.gt/partido-todos-proclama-su-planilla-de-diputados-por-los-municipios-de-guatemala-rumbo-a-las-elecciones-de-2027/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Marisol Romero\" TODOS Guatemala",
+        "\"Marisol Romero\" TODOS diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Julio Aguilar",
+      "partido": "TODOS",
+      "cargo": "diputación distrital",
+      "distrito": "Guatemala",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://todos.gt/partido-todos-proclama-su-planilla-de-diputados-por-los-municipios-de-guatemala-rumbo-a-las-elecciones-de-2027/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Julio Aguilar\" TODOS Guatemala",
+        "\"Julio Aguilar\" TODOS diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Leonel Rodríguez Samayoa",
+      "partido": "CREO",
+      "cargo": "vicepresidencia",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://www.publinews.gt/noticias/2026/11/08/neto-bran-y-leonel-rodriguez-proclamados-binomio-presidencial-de-creo/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Leonel Rodríguez Samayoa\" CREO Guatemala",
+        "\"Leonel Rodríguez Samayoa\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Luis Miguel Ralda Moreno",
+      "partido": "VIVA",
+      "cargo": "vicepresidencia",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://www.prensalibre.com/guatemala/politica/partido-viva-proclama-a-candidatos-a-binomio-presidencial-y-para-alcalde-de-la-capital-breaking/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Luis Miguel Ralda Moreno\" VIVA Guatemala",
+        "\"Luis Miguel Ralda Moreno\" VIVA diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "André Pozuelos",
+      "partido": "SERVIR",
+      "cargo": "vicepresidencia",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://www.prensalibre.com/ahora/guatemala/politica/servir-proclama-a-carlos-pineda-y-andre-pozuelos-como-binomio-presidencial/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"André Pozuelos\" SERVIR Guatemala",
+        "\"André Pozuelos\" SERVIR diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Rafael Ernesto Díaz Aitkenhead",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "1",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Rafael Ernesto Díaz Aitkenhead\" CREO Listado Nacional",
+        "\"Rafael Ernesto Díaz Aitkenhead\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Fernando Enrique Barrios Mazariegos",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "2",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Fernando Enrique Barrios Mazariegos\" CREO Listado Nacional",
+        "\"Fernando Enrique Barrios Mazariegos\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "José Pablo Mendoza Franco",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "3",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"José Pablo Mendoza Franco\" CREO Listado Nacional",
+        "\"José Pablo Mendoza Franco\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Dalila Iliana Del Rosario Maldonado Gramajo",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "4",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Dalila Iliana Del Rosario Maldonado Gramajo\" CREO Listado Nacional",
+        "\"Dalila Iliana Del Rosario Maldonado Gramajo\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Pedro Miguel Hidalgo Marroquín",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "5",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Pedro Miguel Hidalgo Marroquín\" CREO Listado Nacional",
+        "\"Pedro Miguel Hidalgo Marroquín\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Olga Marina Juárez Alfaro",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "6",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Olga Marina Juárez Alfaro\" CREO Listado Nacional",
+        "\"Olga Marina Juárez Alfaro\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Diego Enrique Ronquillo Castillo",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "7",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Diego Enrique Ronquillo Castillo\" CREO Listado Nacional",
+        "\"Diego Enrique Ronquillo Castillo\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "José Armando Alvarado Millares",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "8",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"José Armando Alvarado Millares\" CREO Listado Nacional",
+        "\"José Armando Alvarado Millares\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Luis José Soto García",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "9",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Luis José Soto García\" CREO Listado Nacional",
+        "\"Luis José Soto García\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Carlos José Mencos Bolaños",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "10",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Carlos José Mencos Bolaños\" CREO Listado Nacional",
+        "\"Carlos José Mencos Bolaños\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Deyvi Yoel Humberto Alay Ramírez",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "11",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Deyvi Yoel Humberto Alay Ramírez\" CREO Listado Nacional",
+        "\"Deyvi Yoel Humberto Alay Ramírez\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Juan Alberto Álvarez Martínez",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "12",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Juan Alberto Álvarez Martínez\" CREO Listado Nacional",
+        "\"Juan Alberto Álvarez Martínez\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Carlos Antonio Hernández Molina",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "13",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Carlos Antonio Hernández Molina\" CREO Listado Nacional",
+        "\"Carlos Antonio Hernández Molina\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Sergio Aníbal Peñate Mejía",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "14",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Sergio Aníbal Peñate Mejía\" CREO Listado Nacional",
+        "\"Sergio Aníbal Peñate Mejía\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Juan Carlos Pivaral Escobar",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "15",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Juan Carlos Pivaral Escobar\" CREO Listado Nacional",
+        "\"Juan Carlos Pivaral Escobar\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Pablo René Muñoz Fajardo",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "16",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Pablo René Muñoz Fajardo\" CREO Listado Nacional",
+        "\"Pablo René Muñoz Fajardo\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Carlos Alexandre Cruz Morales",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "17",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Carlos Alexandre Cruz Morales\" CREO Listado Nacional",
+        "\"Carlos Alexandre Cruz Morales\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Esteban Benjamín Girón Hernández",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "18",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Esteban Benjamín Girón Hernández\" CREO Listado Nacional",
+        "\"Esteban Benjamín Girón Hernández\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Juan Luis Grageda Micheo",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "19",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Juan Luis Grageda Micheo\" CREO Listado Nacional",
+        "\"Juan Luis Grageda Micheo\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Gloria Esperanza Quib Tipol",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "20",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Gloria Esperanza Quib Tipol\" CREO Listado Nacional",
+        "\"Gloria Esperanza Quib Tipol\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Miguel Alberto Ramírez Fernández",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "21",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Miguel Alberto Ramírez Fernández\" CREO Listado Nacional",
+        "\"Miguel Alberto Ramírez Fernández\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Alejandro Quiej Bac",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "22",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Alejandro Quiej Bac\" CREO Listado Nacional",
+        "\"Alejandro Quiej Bac\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Roger Estuardo Alay Martínez",
+      "partido": "CREO",
+      "cargo": "diputación nacional",
+      "distrito": "Listado Nacional",
+      "municipio": "",
+      "casilla": "23",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Roger Estuardo Alay Martínez\" CREO Listado Nacional",
+        "\"Roger Estuardo Alay Martínez\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Marlon Jose Muralles Rivera",
+      "partido": "CREO",
+      "cargo": "diputación distrital",
+      "distrito": "Distrito metropolitano",
+      "municipio": "",
+      "casilla": "1",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Marlon Jose Muralles Rivera\" CREO Distrito metropolitano",
+        "\"Marlon Jose Muralles Rivera\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Andrés Jose Camacho Andrade",
+      "partido": "CREO",
+      "cargo": "diputación distrital",
+      "distrito": "Distrito metropolitano",
+      "municipio": "",
+      "casilla": "2",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Andrés Jose Camacho Andrade\" CREO Distrito metropolitano",
+        "\"Andrés Jose Camacho Andrade\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Cristian Rodolfo Álvarez Y Álvarez",
+      "partido": "CREO",
+      "cargo": "diputación distrital",
+      "distrito": "Distrito metropolitano",
+      "municipio": "",
+      "casilla": "3",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Cristian Rodolfo Álvarez Y Álvarez\" CREO Distrito metropolitano",
+        "\"Cristian Rodolfo Álvarez Y Álvarez\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Pablo Gerardo De Leon Vela",
+      "partido": "CREO",
+      "cargo": "diputación distrital",
+      "distrito": "Distrito metropolitano",
+      "municipio": "",
+      "casilla": "4",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Pablo Gerardo De Leon Vela\" CREO Distrito metropolitano",
+        "\"Pablo Gerardo De Leon Vela\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Bayron Daniel Patzán Archila",
+      "partido": "CREO",
+      "cargo": "diputación distrital",
+      "distrito": "Distrito metropolitano",
+      "municipio": "",
+      "casilla": "5",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Bayron Daniel Patzán Archila\" CREO Distrito metropolitano",
+        "\"Bayron Daniel Patzán Archila\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Antonio Jose Peña Castañeda",
+      "partido": "CREO",
+      "cargo": "diputación distrital",
+      "distrito": "Distrito metropolitano",
+      "municipio": "",
+      "casilla": "6",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Antonio Jose Peña Castañeda\" CREO Distrito metropolitano",
+        "\"Antonio Jose Peña Castañeda\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Manuel Alejandro Ruíz García",
+      "partido": "CREO",
+      "cargo": "diputación distrital",
+      "distrito": "Distrito metropolitano",
+      "municipio": "",
+      "casilla": "7",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Manuel Alejandro Ruíz García\" CREO Distrito metropolitano",
+        "\"Manuel Alejandro Ruíz García\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Erick Estuardo Mendez Vela",
+      "partido": "CREO",
+      "cargo": "diputación distrital",
+      "distrito": "Distrito metropolitano",
+      "municipio": "",
+      "casilla": "8",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Erick Estuardo Mendez Vela\" CREO Distrito metropolitano",
+        "\"Erick Estuardo Mendez Vela\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Jorge Luis Bautista Diaz",
+      "partido": "CREO",
+      "cargo": "diputación distrital",
+      "distrito": "Distrito metropolitano",
+      "municipio": "",
+      "casilla": "9",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Jorge Luis Bautista Diaz\" CREO Distrito metropolitano",
+        "\"Jorge Luis Bautista Diaz\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Oscar Andres Lopez Lopez",
+      "partido": "CREO",
+      "cargo": "diputación distrital",
+      "distrito": "Distrito metropolitano",
+      "municipio": "",
+      "casilla": "10",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Oscar Andres Lopez Lopez\" CREO Distrito metropolitano",
+        "\"Oscar Andres Lopez Lopez\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "David Alexander Ortiz",
+      "partido": "CREO",
+      "cargo": "diputación distrital",
+      "distrito": "Distrito metropolitano",
+      "municipio": "",
+      "casilla": "11",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"David Alexander Ortiz\" CREO Distrito metropolitano",
+        "\"David Alexander Ortiz\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Adrián Alexander Pérez Monge",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "1",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Adrián Alexander Pérez Monge\" CREO Guatemala",
+        "\"Adrián Alexander Pérez Monge\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Joaquín Díaz Durán Amleu",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "2",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Joaquín Díaz Durán Amleu\" CREO Guatemala",
+        "\"Joaquín Díaz Durán Amleu\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Erick Mazariegos Godoy",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "3",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Erick Mazariegos Godoy\" CREO Guatemala",
+        "\"Erick Mazariegos Godoy\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "José Arnoldo Veliz Ramírez",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "4",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"José Arnoldo Veliz Ramírez\" CREO Guatemala",
+        "\"José Arnoldo Veliz Ramírez\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Mariela De Los Ángeles García Figueroa",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "5",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Mariela De Los Ángeles García Figueroa\" CREO Guatemala",
+        "\"Mariela De Los Ángeles García Figueroa\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Juan René Del Cid Peche",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "6",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Juan René Del Cid Peche\" CREO Guatemala",
+        "\"Juan René Del Cid Peche\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Delia Fabiola Cosiguá Ramírez",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "7",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Delia Fabiola Cosiguá Ramírez\" CREO Guatemala",
+        "\"Delia Fabiola Cosiguá Ramírez\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Sandra Elizabeth Gálvez Cetina",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "8",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Sandra Elizabeth Gálvez Cetina\" CREO Guatemala",
+        "\"Sandra Elizabeth Gálvez Cetina\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Héctor Javier Valdez Bran",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "9",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Héctor Javier Valdez Bran\" CREO Guatemala",
+        "\"Héctor Javier Valdez Bran\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Laura María Luisa Aguilar Figueroa",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "10",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Laura María Luisa Aguilar Figueroa\" CREO Guatemala",
+        "\"Laura María Luisa Aguilar Figueroa\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Henry Giovanni Macz Milián",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "1",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Henry Giovanni Macz Milián\" CREO Guatemala",
+        "\"Henry Giovanni Macz Milián\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Juan Miguel Díaz Aitkenhead",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "2",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Juan Miguel Díaz Aitkenhead\" CREO Guatemala",
+        "\"Juan Miguel Díaz Aitkenhead\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "María Soledad Donis Estrada",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "3",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"María Soledad Donis Estrada\" CREO Guatemala",
+        "\"María Soledad Donis Estrada\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Carlos Estuardo Cutiño Telles",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "4",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Carlos Estuardo Cutiño Telles\" CREO Guatemala",
+        "\"Carlos Estuardo Cutiño Telles\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Roberto Carlos Larios Raxón",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "5",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Roberto Carlos Larios Raxón\" CREO Guatemala",
+        "\"Roberto Carlos Larios Raxón\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Fernando Amílcar Sierra",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "6",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Fernando Amílcar Sierra\" CREO Guatemala",
+        "\"Fernando Amílcar Sierra\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Daniel Vázquez Hernández",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "7",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Daniel Vázquez Hernández\" CREO Guatemala",
+        "\"Daniel Vázquez Hernández\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Mónica Gabriela Moreno Chachagua",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "8",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Mónica Gabriela Moreno Chachagua\" CREO Guatemala",
+        "\"Mónica Gabriela Moreno Chachagua\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Juan Alejandro Aj Cu",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "9",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Juan Alejandro Aj Cu\" CREO Guatemala",
+        "\"Juan Alejandro Aj Cu\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Yuri Ernesto Hun Del Cid",
+      "partido": "CREO",
+      "cargo": "diputación Parlacen",
+      "distrito": "",
+      "municipio": "",
+      "casilla": "10",
+      "fuente_proclamacion": "https://epinvestiga.com/investigacion/la-vieja-politica-detras-de-la-apuesta-presidencial-de-neto-bran/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Yuri Ernesto Hun Del Cid\" CREO Guatemala",
+        "\"Yuri Ernesto Hun Del Cid\" CREO diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Brian Corado Cerón",
+      "partido": "CABAL",
+      "cargo": "diputación distrital",
+      "distrito": "Chiquimula",
+      "municipio": "",
+      "casilla": "1",
+      "fuente_proclamacion": "https://lahora.gt/investigacion/diego/2026/09/28/tal-y-como-dijo-la-hora-hijo-de-corado-campos-cierra-alianza-con-luis-aguirre/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Brian Corado Cerón\" CABAL Chiquimula",
+        "\"Brian Corado Cerón\" CABAL diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Yulissa Peralta",
+      "partido": "CABAL",
+      "cargo": "diputación distrital",
+      "distrito": "Chiquimula",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://lahora.gt/investigacion/diego/2026/09/28/tal-y-como-dijo-la-hora-hijo-de-corado-campos-cierra-alianza-con-luis-aguirre/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Yulissa Peralta\" CABAL Chiquimula",
+        "\"Yulissa Peralta\" CABAL diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Kimberly Portillo",
+      "partido": "CABAL",
+      "cargo": "diputación distrital",
+      "distrito": "Chiquimula",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://lahora.gt/investigacion/diego/2026/09/28/tal-y-como-dijo-la-hora-hijo-de-corado-campos-cierra-alianza-con-luis-aguirre/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Kimberly Portillo\" CABAL Chiquimula",
+        "\"Kimberly Portillo\" CABAL diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Manuel de Jesús Archila Cordón",
+      "partido": "CABAL",
+      "cargo": "diputación distrital",
+      "distrito": "Guatemala",
+      "municipio": "",
+      "casilla": "1",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/manuel-archila-encabeza-nomina-de-candidatos-a-diputados-de-cabal-del-departamento-de-guatemala/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Manuel de Jesús Archila Cordón\" CABAL Guatemala",
+        "\"Manuel de Jesús Archila Cordón\" CABAL diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "José Gálvez",
+      "partido": "CABAL",
+      "cargo": "diputación distrital",
+      "distrito": "Guatemala",
+      "municipio": "",
+      "casilla": "2",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/manuel-archila-encabeza-nomina-de-candidatos-a-diputados-de-cabal-del-departamento-de-guatemala/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"José Gálvez\" CABAL Guatemala",
+        "\"José Gálvez\" CABAL diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Byron Cartagena",
+      "partido": "CABAL",
+      "cargo": "diputación distrital",
+      "distrito": "Guatemala",
+      "municipio": "",
+      "casilla": "3",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/manuel-archila-encabeza-nomina-de-candidatos-a-diputados-de-cabal-del-departamento-de-guatemala/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Byron Cartagena\" CABAL Guatemala",
+        "\"Byron Cartagena\" CABAL diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "José Araneda",
+      "partido": "CABAL",
+      "cargo": "diputación distrital",
+      "distrito": "Distrito Central",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/cabal-proclama-a-jose-araneda-y-kevin-chacon-como-candidatos-a-diputados-por-el-distrito-central/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"José Araneda\" CABAL Distrito Central",
+        "\"José Araneda\" CABAL diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Kevin Chacón",
+      "partido": "CABAL",
+      "cargo": "diputación distrital",
+      "distrito": "Distrito Central",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/cabal-proclama-a-jose-araneda-y-kevin-chacon-como-candidatos-a-diputados-por-el-distrito-central/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Kevin Chacón\" CABAL Distrito Central",
+        "\"Kevin Chacón\" CABAL diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "César Roberto Dávila",
+      "partido": "UNE",
+      "cargo": "diputación distrital",
+      "distrito": "Guatemala",
+      "municipio": "",
+      "casilla": "1",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/diputado-cesar-davila-encabeza-listado-de-candidatos-a-diputados-por-el-departamento-de-guatemala/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"César Roberto Dávila\" UNE Guatemala",
+        "\"César Roberto Dávila\" UNE diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Cándido Fernando Leal",
+      "partido": "UNE",
+      "cargo": "diputación distrital",
+      "distrito": "Guatemala",
+      "municipio": "",
+      "casilla": "2",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/diputado-cesar-davila-encabeza-listado-de-candidatos-a-diputados-por-el-departamento-de-guatemala/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Cándido Fernando Leal\" UNE Guatemala",
+        "\"Cándido Fernando Leal\" UNE diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Odie Cuéllar",
+      "partido": "UNE",
+      "cargo": "diputación distrital",
+      "distrito": "Guatemala",
+      "municipio": "",
+      "casilla": "3",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/diputado-cesar-davila-encabeza-listado-de-candidatos-a-diputados-por-el-departamento-de-guatemala/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Odie Cuéllar\" UNE Guatemala",
+        "\"Odie Cuéllar\" UNE diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Karoll Paredes",
+      "partido": "TODOS",
+      "cargo": "diputación distrital",
+      "distrito": "El Progreso",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://todos.gt/todos-proclama-planilla-a-diputados-por-el-progreso-rumbo-a-las-proximas-elecciones/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Karoll Paredes\" TODOS El Progreso",
+        "\"Karoll Paredes\" TODOS diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Julio Romeo Gudiel",
+      "partido": "TODOS",
+      "cargo": "diputación distrital",
+      "distrito": "El Progreso",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://todos.gt/todos-proclama-planilla-a-diputados-por-el-progreso-rumbo-a-las-proximas-elecciones/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Julio Romeo Gudiel\" TODOS El Progreso",
+        "\"Julio Romeo Gudiel\" TODOS diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Marvin Zepeda",
+      "partido": "TODOS",
+      "cargo": "diputación distrital",
+      "distrito": "Jutiapa",
+      "municipio": "",
+      "casilla": "1",
+      "fuente_proclamacion": "https://todos.gt/marvin-zepeda-encabezara-la-planilla-de-diputados-por-jutiapa-en-las-proximas-elecciones/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Marvin Zepeda\" TODOS Jutiapa",
+        "\"Marvin Zepeda\" TODOS diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Marco Pérez",
+      "partido": "TODOS",
+      "cargo": "diputación distrital",
+      "distrito": "Sacatepéquez",
+      "municipio": "",
+      "casilla": "1",
+      "fuente_proclamacion": "https://todos.gt/todos-fortalece-su-presencia-nacional-y-proclama-a-marco-perez-para-liderar-la-planilla-en-sacatepequez/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Marco Pérez\" TODOS Sacatepéquez",
+        "\"Marco Pérez\" TODOS diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Abraham Chocoy Par",
+      "partido": "VIVA",
+      "cargo": "diputación distrital",
+      "distrito": "Sololá",
+      "municipio": "",
+      "casilla": "1",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/viva-proclama-a-sus-candidatos-a-diputados-por-solola/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Abraham Chocoy Par\" VIVA Sololá",
+        "\"Abraham Chocoy Par\" VIVA diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Pedro Rubén Roche Cotuc",
+      "partido": "VIVA",
+      "cargo": "diputación distrital",
+      "distrito": "Sololá",
+      "municipio": "",
+      "casilla": "2",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/viva-proclama-a-sus-candidatos-a-diputados-por-solola/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Pedro Rubén Roche Cotuc\" VIVA Sololá",
+        "\"Pedro Rubén Roche Cotuc\" VIVA diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Lucrecia Mendoza Cuy",
+      "partido": "VIVA",
+      "cargo": "diputación distrital",
+      "distrito": "Sololá",
+      "municipio": "",
+      "casilla": "3",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/viva-proclama-a-sus-candidatos-a-diputados-por-solola/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Lucrecia Mendoza Cuy\" VIVA Sololá",
+        "\"Lucrecia Mendoza Cuy\" VIVA diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Juan Benjamín Méndez Castillo",
+      "partido": "VIVA",
+      "cargo": "diputación distrital",
+      "distrito": "Quiché",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/viva-proclama-y-juramenta-a-sus-candidatos-a-diputados-por-quiche/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Juan Benjamín Méndez Castillo\" VIVA Quiché",
+        "\"Juan Benjamín Méndez Castillo\" VIVA diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Héctor Morán Vin",
+      "partido": "VIVA",
+      "cargo": "diputación distrital",
+      "distrito": "Quiché",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/viva-proclama-y-juramenta-a-sus-candidatos-a-diputados-por-quiche/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Héctor Morán Vin\" VIVA Quiché",
+        "\"Héctor Morán Vin\" VIVA diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "David Alexander Chávez Poncio",
+      "partido": "VIVA",
+      "cargo": "diputación distrital",
+      "distrito": "Quiché",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/viva-proclama-y-juramenta-a-sus-candidatos-a-diputados-por-quiche/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"David Alexander Chávez Poncio\" VIVA Quiché",
+        "\"David Alexander Chávez Poncio\" VIVA diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Ricardo Enrique Quiñónez Girón",
+      "partido": "VIVA",
+      "cargo": "diputación distrital",
+      "distrito": "Quiché",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/viva-proclama-y-juramenta-a-sus-candidatos-a-diputados-por-quiche/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Ricardo Enrique Quiñónez Girón\" VIVA Quiché",
+        "\"Ricardo Enrique Quiñónez Girón\" VIVA diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Josefa Daniela Equila Morales",
+      "partido": "VIVA",
+      "cargo": "diputación distrital",
+      "distrito": "Quiché",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/viva-proclama-y-juramenta-a-sus-candidatos-a-diputados-por-quiche/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Josefa Daniela Equila Morales\" VIVA Quiché",
+        "\"Josefa Daniela Equila Morales\" VIVA diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Maynor David López López",
+      "partido": "VIVA",
+      "cargo": "diputación distrital",
+      "distrito": "Quiché",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/viva-proclama-y-juramenta-a-sus-candidatos-a-diputados-por-quiche/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Maynor David López López\" VIVA Quiché",
+        "\"Maynor David López López\" VIVA diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Santiago Laynez Herrera",
+      "partido": "VIVA",
+      "cargo": "diputación distrital",
+      "distrito": "Quiché",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/viva-proclama-y-juramenta-a-sus-candidatos-a-diputados-por-quiche/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Santiago Laynez Herrera\" VIVA Quiché",
+        "\"Santiago Laynez Herrera\" VIVA diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Eddy Estuardo García Sical",
+      "partido": "VIVA",
+      "cargo": "diputación distrital",
+      "distrito": "Quiché",
+      "municipio": "",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/viva-proclama-y-juramenta-a-sus-candidatos-a-diputados-por-quiche/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Eddy Estuardo García Sical\" VIVA Quiché",
+        "\"Eddy Estuardo García Sical\" VIVA diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Elios Uriel Samayoa López",
+      "partido": "Victoria",
+      "cargo": "diputación distrital",
+      "distrito": "Escuintla",
+      "municipio": "",
+      "casilla": "1",
+      "fuente_proclamacion": "https://www.tn23.tv/victoria-presenta-y-juramenta-planilla-distrital-de-diputados-en-asamblea-en-escuintla/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Elios Uriel Samayoa López\" Victoria Escuintla",
+        "\"Elios Uriel Samayoa López\" Victoria diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Linda Marily Catalán González de Cifuentes",
+      "partido": "Victoria",
+      "cargo": "diputación distrital",
+      "distrito": "Escuintla",
+      "municipio": "",
+      "casilla": "2",
+      "fuente_proclamacion": "https://www.tn23.tv/victoria-presenta-y-juramenta-planilla-distrital-de-diputados-en-asamblea-en-escuintla/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Linda Marily Catalán González de Cifuentes\" Victoria Escuintla",
+        "\"Linda Marily Catalán González de Cifuentes\" Victoria diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Maydelin Maritza Cristales del Cid de Hernández",
+      "partido": "Victoria",
+      "cargo": "diputación distrital",
+      "distrito": "Escuintla",
+      "municipio": "",
+      "casilla": "3",
+      "fuente_proclamacion": "https://www.tn23.tv/victoria-presenta-y-juramenta-planilla-distrital-de-diputados-en-asamblea-en-escuintla/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Maydelin Maritza Cristales del Cid de Hernández\" Victoria Escuintla",
+        "\"Maydelin Maritza Cristales del Cid de Hernández\" Victoria diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Jorge Manuel Cifuentes Orellana",
+      "partido": "Victoria",
+      "cargo": "diputación distrital",
+      "distrito": "Escuintla",
+      "municipio": "",
+      "casilla": "4",
+      "fuente_proclamacion": "https://www.tn23.tv/victoria-presenta-y-juramenta-planilla-distrital-de-diputados-en-asamblea-en-escuintla/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Jorge Manuel Cifuentes Orellana\" Victoria Escuintla",
+        "\"Jorge Manuel Cifuentes Orellana\" Victoria diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Maida Aracely Herrera Donis de Méndez",
+      "partido": "Victoria",
+      "cargo": "diputación distrital",
+      "distrito": "Escuintla",
+      "municipio": "",
+      "casilla": "5",
+      "fuente_proclamacion": "https://www.tn23.tv/victoria-presenta-y-juramenta-planilla-distrital-de-diputados-en-asamblea-en-escuintla/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Maida Aracely Herrera Donis de Méndez\" Victoria Escuintla",
+        "\"Maida Aracely Herrera Donis de Méndez\" Victoria diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Diana Marcela Toledo Morales",
+      "partido": "Victoria",
+      "cargo": "diputación distrital",
+      "distrito": "Escuintla",
+      "municipio": "",
+      "casilla": "6",
+      "fuente_proclamacion": "https://www.tn23.tv/victoria-presenta-y-juramenta-planilla-distrital-de-diputados-en-asamblea-en-escuintla/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Diana Marcela Toledo Morales\" Victoria Escuintla",
+        "\"Diana Marcela Toledo Morales\" Victoria diputado OR alcalde OR asamblea"
+      ]
+    },
+    {
+      "persona": "Cristian Alberto Chávez López",
+      "partido": "UNE",
+      "cargo": "alcaldía",
+      "distrito": "",
+      "municipio": "Chinautla",
+      "casilla": "s/d",
+      "fuente_proclamacion": "https://elmetropolitano.com.gt/es/cristian-chavez-proclamado-candidato-a-alcalde-de-la-une-en-chinautla/",
+      "marca": "sin más información pública (capa 1)",
+      "consultas": [
+        "\"Cristian Alberto Chávez López\" UNE Chinautla",
+        "\"Cristian Alberto Chávez López\" UNE diputado OR alcalde OR asamblea"
+      ]
+    }
+  ]
+}
