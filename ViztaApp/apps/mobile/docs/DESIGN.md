@@ -151,7 +151,11 @@ publicado, en vigor; cada uno con su fecha si consta. Los rótulos son
 sustantivos cortos: «Ejecutivo», no «al Ejecutivo». Mientras no se sanciona,
 el paso en que va es «Ejecutivo». Un decreto vetado sigue al Congreso: el
 punto rojo de «vetado» y después «Congreso» (sin resolver), «veto aceptado»
-(en rojo: ahí termina) o «veto superado» (sigue a publicado y en vigor). Lo
+(en rojo: ahí termina) o «veto superado» (sigue a publicado y en vigor). Un
+decreto suspendido (`normas.estado = 'suspendida'`, PJ, 16-dic-2026) lleva,
+después de publicado, el punto amarillo de «suspendido» (ahí va) y luego «en
+vigor» sin llenar, con la fecha que fijaba; su pill es amarilla y no sale en el
+buscador legal. Lo
 que el pleno resolvió sale de su votación, no se supone. La descripción larga
 de una ley se pliega a tres renglones con «leer más».
 

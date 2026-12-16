@@ -10,19 +10,23 @@ import GloboAyuda from './GloboAyuda';
 const TINTA = '#2F4A7A';
 const RAYA = 'rgba(28,43,34,0.12)';
 const ROJO = COLOR_VOTO.contra;
+/** Suspendido: el amarillo de un estado detenido (PJ, 16-dic-2026). */
+export const AMARILLO = '#E2B33C';
 
 /**
  * El estado de una ley o un decreto, en su pill. El veto va en rojo con letra
- * blanca, para que se vea antes que el título; los demás, en gris.
+ * blanca, para que se vea antes que el título; lo suspendido, en amarillo con
+ * letra de tinta; los demás, en gris.
  */
 export function PillEstado({ estado, children }) {
   const veto = estado === 'vetado' || /^vetad[ao]$/.test(String(children || ''));
+  const suspendida = !veto && (estado === 'suspendida' || /^suspendid[ao]$/.test(String(children || '')));
   return (
     <View style={{
       paddingHorizontal: 8, paddingVertical: 2, borderRadius: 999,
-      backgroundColor: veto ? ROJO : 'rgba(28,43,34,0.06)',
+      backgroundColor: veto ? ROJO : suspendida ? AMARILLO : 'rgba(28,43,34,0.06)',
     }}>
-      <Text style={{ fontSize: 11, fontWeight: veto ? '700' : '500', color: veto ? '#FFFFFF' : INK.meta }}>{children}</Text>
+      <Text style={{ fontSize: 11, fontWeight: veto || suspendida ? '700' : '500', color: veto ? '#FFFFFF' : suspendida ? '#1C2B22' : INK.meta }}>{children}</Text>
     </View>
   );
 }
@@ -62,9 +66,9 @@ export default function CaminoDecreto({ decreto, eventos, estado, fechaVigencia,
       <View style={{ flexDirection: 'row' }}>
         {pasos.map((p, i) => {
           const esta = i === actual;
-          const color = p.veto ? ROJO : p.hecho ? TINTA : 'rgba(28,43,34,0.18)';
-          // El tramo que llega a un paso toma su color: tinta si ya pasó, rojo si es el veto.
-          const tramo = (j) => (pasos[j]?.hecho ? (pasos[j].veto ? ROJO : TINTA) : RAYA);
+          const color = p.veto ? ROJO : p.suspension ? AMARILLO : p.hecho ? TINTA : 'rgba(28,43,34,0.18)';
+          // El tramo que llega a un paso toma su color: tinta si ya pasó, rojo si es el veto, amarillo si es la suspensión.
+          const tramo = (j) => (pasos[j]?.hecho ? (pasos[j].veto ? ROJO : pasos[j].suspension ? AMARILLO : TINTA) : RAYA);
           return (
             <Pressable key={p.clave} onPress={() => tocar(i)} style={{ flex: 1, alignItems: 'center', paddingBottom: 4 }}
               accessibilityRole="button" accessibilityState={{ expanded: abierto === i }}
@@ -79,7 +83,7 @@ export default function CaminoDecreto({ decreto, eventos, estado, fechaVigencia,
                 }} />
                 <View style={{ flex: 1, height: 2, backgroundColor: i === pasos.length - 1 ? 'transparent' : tramo(i + 1) }} />
               </View>
-              <Text numberOfLines={1} style={{ fontSize: 10, marginTop: 5, color: p.veto ? ROJO : esta ? TINTA : p.hecho ? INK.meta : INK.faint, fontWeight: esta || abierto === i ? '700' : '400' }}>{p.nombre}</Text>
+              <Text numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.85} style={{ fontSize: 10, marginTop: 5, color: p.veto ? ROJO : p.suspension ? '#8A6A12' : esta ? TINTA : p.hecho ? INK.meta : INK.faint, fontWeight: esta || abierto === i ? '700' : '400' }}>{p.nombre}</Text>
               {p.fecha ? <Text style={{ fontSize: 9.5, marginTop: 1, color: INK.faint }}>{dia(p.fecha)}</Text> : null}
             </Pressable>
           );

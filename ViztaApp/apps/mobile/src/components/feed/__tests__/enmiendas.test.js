@@ -94,6 +94,17 @@ describe('el camino de un decreto', () => {
     expect(caminoDelDecreto({ estado: 'pendiente_sancion' }).pasos[3].ayuda).not.toMatch(/ficha/);
   });
 
+  test('suspendido: punto amarillo antes de en vigor, y ahí va', () => {
+    const c = caminoDelDecreto({ estado: 'suspendida', fechaVigencia: '2026-12-17', hoy: '2026-12-16', eventos: [
+      { tipo: 'aprobada', fecha: '2026-11-03' }, { tipo: 'sancionada', fecha: '2026-11-16' },
+    ] });
+    expect(pasos(c)).toBe('aprobado✓ ejecutivo✓ sancionado✓ publicado✓ suspendido✓ vigor·');
+    expect(c.pasos[c.actual].clave).toBe('suspendido');
+    expect(c.pasos[4].suspension).toBe(true);
+    expect(c.pasos[5]).toMatchObject({ fecha: '2026-12-17', hecho: false });
+    expect(c.pasos[5].ayuda).toMatch(/^Debía entrar en vigor el 17 dic 2026/);
+  });
+
   test('vetado y sin resolver: queda en el Congreso', () => {
     const c = caminoDelDecreto({ estado: 'vetado', eventos: [{ tipo: 'aprobada', fecha: '2026-09-29' }, { tipo: 'vetada', fecha: '2026-10-28' }] });
     expect(pasos(c)).toBe('aprobado✓ ejecutivo✓ vetado✓ congreso·');

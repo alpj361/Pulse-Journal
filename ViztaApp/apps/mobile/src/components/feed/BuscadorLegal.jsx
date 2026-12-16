@@ -614,7 +614,7 @@ function CabezaNorma({ norma, dentro, onDentro, cuantos, total, registro, onInic
   // Un decreto reciente lleva su camino (aprobado, sancionado, publicado, en
   // vigor), que ya tiene sus fechas; un código de hace décadas, no.
   const camino = useMemo(() => delDecreto(norma.decreto, registro.iniciativas), [norma.decreto, registro.iniciativas]);
-  const conCamino = camino.iniciativas.length > 0 || ['vetado', 'pendiente_sancion', 'vigencia_diferida'].includes(norma.estado);
+  const conCamino = camino.iniciativas.length > 0 || ['vetado', 'pendiente_sancion', 'vigencia_diferida', 'suspendida'].includes(norma.estado);
   const fecha = !conCamino && norma.fecha_publicacion
     ? new Date(`${norma.fecha_publicacion}T12:00:00`).toLocaleDateString('es-GT', { day: 'numeric', month: 'short', year: 'numeric' })
     : null;
