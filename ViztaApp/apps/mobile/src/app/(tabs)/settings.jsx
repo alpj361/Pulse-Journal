@@ -276,7 +276,7 @@ function TermsModal({ visible, onClose }) {
     {
       title: '1. Sobre Vizta',
       content:
-        'Vizta es una herramienta digital hecha por StandAtPD, un colectivo diseñador de herramientas digitales enfocado en la comunicación. Es una aplicación de noticias e información pública para usuarios en Guatemala y Centroamérica. Su uso es gratuito y no requiere registro.',
+        'Vizta es una herramienta digital hecha por StandAtPD, un colectivo diseñador de herramientas digitales enfocado en la comunicación. Es una aplicación de noticias e información pública para usuarios en Guatemala y Centroamérica. Su uso es gratuito; las noticias no requieren cuenta, y las notas y los posts guardados sí.',
     },
     {
       title: '2. Uso de la aplicación',
@@ -301,17 +301,17 @@ function TermsModal({ visible, onClose }) {
     {
       title: '6. Privacidad',
       content:
-        'Vizta no recopila datos personales de usuarios sin cuenta. Si conectas el Portal Web, se usa tu correo electrónico únicamente para autenticación. No compartimos datos con terceros con fines comerciales.',
+        'El manejo de datos se describe en la Política de Privacidad. No vendemos datos ni los compartimos con fines comerciales. La cuenta puede eliminarse desde Ajustes.',
     },
     {
-      title: '7. Búsqueda con Inteligencia Artificial',
+      title: '7. Inteligencia artificial',
       content:
-        'Vizta incluye una función de búsqueda de personas en el Codex mediante inteligencia artificial. Al ingresar un nombre, este se envía como consulta a motores de búsqueda e IA para obtener información pública disponible en internet. El nombre ingresado se usa exclusivamente para ejecutar la búsqueda y no se almacena ni asocia a tu perfil. Los resultados provienen de fuentes públicas y no garantizamos su exactitud.',
+        'Los análisis de posts y las respuestas del buscador legal se generan con inteligencia artificial a partir de fuentes públicas. Pueden contener errores: no sustituyen la lectura de la fuente ni la asesoría legal profesional.',
     },
     {
       title: '8. Posts y guardado de contenido',
       content:
-        'Vizta permite guardar artículos y enlaces como posts en tu perfil. Esta función actúa como un marcador personal (bookmark) de contenido web. Los posts que guardes se almacenan asociados a tu cuenta en el Portal Web si estás conectado. Puedes eliminarlos en cualquier momento. No vendemos ni compartimos esta información con terceros.',
+        'Vizta permite guardar artículos y enlaces como posts en tu perfil. Esta función actúa como un marcador personal (bookmark) de contenido web. Los posts que guardes se almacenan asociados a tu cuenta, la misma del Portal Web. Puedes eliminarlos en cualquier momento. No vendemos ni compartimos esta información con terceros.',
     },
     {
       title: '9. Sin suscripciones',
@@ -390,7 +390,7 @@ function TermsModal({ visible, onClose }) {
             showsVerticalScrollIndicator={false}
           >
             <Text style={{ fontSize: 12, color: INK.meta, marginBottom: 20, lineHeight: 18 }}>
-              Última actualización: abril 2026 · Versión Alpha
+              Última actualización: diciembre 2026
             </Text>
 
             {sections.map((section, i) => (
@@ -430,52 +430,62 @@ function PrivacyModal({ visible, onClose }) {
 
   const sections = [
     {
-      title: '1. Sin recopilación de datos',
+      title: '1. Qué se guarda',
       content:
-        'Vizta no recopila, almacena ni comparte datos personales de sus usuarios. No usamos cookies de rastreo, no tenemos analíticas de comportamiento ni vendemos información a terceros.',
+        'Leer noticias, el Congreso y el buscador legal no requiere cuenta. Con cuenta (Apple o correo) se guardan: el correo y el nombre, las notas que escribas con sus fotos, audios y documentos, los posts que guardes con su análisis, y las preferencias de la app.',
     },
     {
-      title: '2. Uso sin cuenta',
+      title: '2. Ubicación',
       content:
-        'Todas las funciones principales de Vizta son accesibles sin necesidad de crear una cuenta o proporcionar ningún dato personal.',
+        'La ubicación solo se usa cuando marcas el lugar en una nota, y queda guardada en esa nota. La app no sigue tu ubicación ni la usa en segundo plano.',
     },
     {
-      title: '3. Portal Web',
+      title: '3. Cámara, micrófono y fotos',
       content:
-        'El Portal Web es la plataforma de donde nació Vizta. Es un servicio con sus propios términos y condiciones de uso, independientes a los de esta app. Si decides conectarlo, tu correo electrónico se usa únicamente para autenticarte. Puedes desconectarte en cualquier momento desde Ajustes.',
+        'Se usan solo para adjuntar fotos, grabar notas de voz o elegir imágenes dentro de una nota. Nada se graba ni se sube sin que lo pidas.',
     },
     {
-      title: '4. Posts y bookmarks',
+      title: '4. Inteligencia artificial',
       content:
-        'Si guardas artículos o enlaces como posts desde la app, estos se almacenan en tu cuenta del Portal Web (si estás conectado). Esta información es exclusivamente tuya: no la compartimos con terceros ni la usamos con fines publicitarios. Puedes eliminar tus posts en cualquier momento.',
+        'Para analizar un post o responder una pregunta en el buscador legal, el contenido del post o la pregunta se envía a servicios externos de inteligencia artificial. Se usa solo para generar esa respuesta; esos servicios no reciben tu nombre ni tu correo.',
     },
     {
-      title: '5. Vizta Chat',
+      title: '5. Analítica de uso',
       content:
-        'Las consultas que realizas en el chat de IA se envían a servicios externos de inteligencia artificial para generar respuestas. Estas consultas se usan únicamente para procesar tu pregunta puntual y no se asocian a tu identidad. Si tienes el Portal Web conectado, el chat puede guardar contexto de conversaciones anteriores para mejorar tus respuestas futuras. Puedes desconectar el Portal Web en cualquier momento desde Ajustes para borrar este contexto.',
+        'Registramos eventos de uso (por ejemplo, que se abrió una sección o se guardó un post) con PostHog, asociados a un identificador de la cuenta. Estos eventos no llevan el texto de tus notas, titulares ni enlaces. No grabamos la pantalla ni usamos los datos para publicidad o rastreo entre apps.',
     },
     {
-      title: '6. Memoria de conversación',
+      title: '6. Notificaciones',
       content:
-        'Si estás conectado al Portal Web, Vizta puede conservar un historial resumido de tus conversaciones con la IA para personalizar futuras respuestas. Este historial está asociado únicamente a tu cuenta y no se comparte con terceros. Puedes eliminar este contexto desconectando tu cuenta desde Ajustes.',
+        'Si aceptas las notificaciones, se guarda un token del dispositivo para avisarte, por ejemplo, cuando un post termina de analizarse. Puedes quitar el permiso desde los ajustes del teléfono.',
     },
     {
-      title: '7. Notificaciones',
+      title: '7. Con quién se comparte',
       content:
-        'Vizta puede solicitarte permiso para enviarte notificaciones push. Si aceptas, se genera un token de dispositivo que se usa exclusivamente para enviar notificaciones de la app. Este token no se vende ni comparte con terceros. Puedes revocar este permiso en cualquier momento desde la configuración de tu dispositivo.',
+        'No vendemos datos ni los compartimos con fines publicitarios. Solo los reciben los servicios que hacen funcionar la app: la base de datos y el almacenamiento (Supabase), la analítica (PostHog) y los servicios de inteligencia artificial descritos arriba.',
     },
     {
-      title: '8. Contenido de terceros',
+      title: '8. Portal Web',
       content:
-        'La app muestra contenido proveniente de medios de comunicación externos. Estos medios pueden tener sus propias políticas de privacidad. Vizta no tiene control sobre el contenido ni las prácticas de esos sitios.',
+        'La cuenta es la misma del Portal Web de Pulse. Lo que guardes con esa cuenta se ve en ambos lugares.',
     },
     {
-      title: '9. Cambios a esta política',
+      title: '9. Eliminar la cuenta',
       content:
-        'Esta política puede actualizarse conforme Vizta expanda sus funcionalidades. Cualquier cambio relevante en el manejo de datos será notificado mediante una actualización de la app. Te recomendamos revisar esta sección periódicamente.',
+        'Desde Ajustes puedes eliminar la cuenta. Se borran la cuenta, las notas con sus archivos, los posts guardados con su análisis y las preferencias, también en el Portal Web. Si entraste con Apple, también se revoca el acceso de Vizta a tu Apple ID.',
     },
     {
-      title: '10. Contacto',
+      title: '10. Contenido de terceros',
+      content:
+        'La app muestra contenido de medios de comunicación y fuentes públicas. Esos sitios tienen sus propias políticas de privacidad.',
+    },
+    {
+      title: '11. Cambios a esta política',
+      content:
+        'Si cambia el manejo de datos, se actualizará esta política con la app.',
+    },
+    {
+      title: '12. Contacto',
       content:
         'Si tienes preguntas sobre privacidad, escríbenos a: contacto@standatpd.com',
     },
@@ -536,7 +546,7 @@ function PrivacyModal({ visible, onClose }) {
             showsVerticalScrollIndicator={false}
           >
             <Text style={{ fontSize: 12, color: INK.meta, marginBottom: 20, lineHeight: 18 }}>
-              Última actualización: abril 2026 · Versión Alpha
+              Última actualización: diciembre 2026
             </Text>
 
             {/* Highlight box */}
@@ -553,7 +563,7 @@ function PrivacyModal({ visible, onClose }) {
             }}>
               <Text style={{ fontSize: 18 }}>🔒</Text>
               <Text style={{ fontSize: 13, color: 'rgba(110,231,183,0.9)', lineHeight: 20, flex: 1, fontWeight: '600' }}>
-                Vizta no recopila ni vende datos personales. Tu privacidad es una prioridad.
+                Vizta no vende datos personales ni los usa para publicidad.
               </Text>
             </View>
 
