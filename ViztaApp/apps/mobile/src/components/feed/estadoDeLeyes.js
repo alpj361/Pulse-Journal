@@ -19,6 +19,7 @@ const NOMBRE = {
   derogada: 'derogada',
   pendiente_sancion: 'pendiente de sanción',
   vigencia_diferida: 'vigencia diferida',
+  suspendida: 'suspendida',
 };
 
 /** El nombre del estado, o «estado sin confirmar» si no hay ficha. */
@@ -96,7 +97,7 @@ function fechaDe(eventos, tipo) {
 }
 
 const VIGOR = new Set(['vigente', 'reformada', 'derogada']);
-const PUBLICADA = new Set(['vigente', 'reformada', 'derogada', 'vigencia_diferida']);
+const PUBLICADA = new Set(['vigente', 'reformada', 'derogada', 'vigencia_diferida', 'suspendida']);
 
 const dia = (iso) => new Date(`${iso}T12:00:00`).toLocaleDateString('es-GT', { day: 'numeric', month: 'short', year: 'numeric' });
 const el = (p) => (p?.fecha ? ` el ${dia(p.fecha)}` : '');
@@ -139,13 +140,17 @@ export function caminoDelDecreto({ eventos = [], estado = null, fechaVigencia = 
     pasos.push(
       ...(vetado ? [] : [{ clave: 'sancionado', nombre: 'sancionado', ...sancionado, hecho: !!sancionado }]),
       { clave: 'publicado', nombre: 'publicado', hecho: publicado },
+      // Suspendido antes de entrar en vigor (PJ, 16-dic-2026): un punto amarillo antes de «en vigor».
+      ...(estado === 'suspendida' ? [{ clave: 'suspendido', nombre: 'suspendido', hecho: true, suspension: true }] : []),
       { clave: 'vigor', nombre: 'en vigor', fecha: fechaVigencia || null, hecho: !!enVigor },
     );
   }
   // Lo que ya pasó después dice que lo de antes también pasó.
   for (let i = pasos.length - 2; i >= 0; i -= 1) if (pasos[i + 1].hecho) pasos[i].hecho = true;
   const pendiente = pasos.findIndex((p) => !p.hecho);
-  const actual = pendiente === -1 ? pasos.length - 1 : pendiente;
+  const suspension = pasos.findIndex((p) => p.suspension);
+  // Un suspendido está en su suspensión, no esperando la vigencia.
+  const actual = suspension !== -1 ? suspension : pendiente === -1 ? pasos.length - 1 : pendiente;
   const ctx = { estado, fechaVigencia, enVigor, sinFicha };
   return { pasos: pasos.map((p) => ({ ...p, ayuda: ayudaDelPaso(p, ctx) })), actual, vetado: !!vetado };
 }
@@ -170,8 +175,11 @@ export function ayudaDelPaso(p, { estado, fechaVigencia, enVigor, sinFicha } = {
     case 'publicado':
       if (p.hecho) return 'Se publicó en el Diario de Centro América, el diario oficial. Desde la publicación cuenta el plazo para que entre en vigor.';
       return `Después de la sanción se publica en el Diario de Centro América, el diario oficial.${sinFicha ? ' La ficha de la ley, con su texto, aparece cuando se publica.' : ''}`;
+    case 'suspendido':
+      return 'Está suspendido: no se aplica mientras dure la suspensión.';
     case 'vigor':
       if (estado === 'derogada') return 'Estuvo vigente, pero otra ley la derogó.';
+      if (estado === 'suspendida') return fechaVigencia ? `Debía entrar en vigor el ${dia(fechaVigencia)}; la suspensión lo detuvo.` : 'La suspensión detuvo su entrada en vigor.';
       if (enVigor) return fechaVigencia ? `Está vigente desde el ${dia(fechaVigencia)}: ya se aplica.` : 'Está vigente: ya se aplica.';
       if (fechaVigencia) return `Entra en vigor el ${dia(fechaVigencia)}, la fecha que fija el decreto.`;
       return 'Una ley entra en vigor ocho días después de publicarse, salvo que ella misma fije otro plazo.';

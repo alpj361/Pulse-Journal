@@ -316,6 +316,7 @@ test('lo que todavía no es ley no sale en el buscador; las iniciativas, sí', (
   expect(r.map((x) => x.normaId || x.numero)).toEqual(['cp', 'cp', 6493]);
   expect(seBusca('vetado')).toBe(false);
   expect(seBusca('pendiente_sancion')).toBe(false);
+  expect(seBusca('suspendida')).toBe(false);
   expect(seBusca('derogada')).toBe(true);
   expect(seBusca(undefined)).toBe(true);
 });

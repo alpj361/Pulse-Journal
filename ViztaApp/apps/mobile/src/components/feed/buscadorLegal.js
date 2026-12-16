@@ -276,7 +276,7 @@ export function rotuloDeNorma(norma) {
 }
 
 const NOMBRE_ESTADO = {
-  vigente: null, derogada: 'derogada', vetado: 'vetada', pendiente_sancion: 'pendiente de sanción', vigencia_diferida: 'vigencia diferida',
+  vigente: null, derogada: 'derogada', vetado: 'vetada', pendiente_sancion: 'pendiente de sanción', vigencia_diferida: 'vigencia diferida', suspendida: 'suspendida',
 };
 /** Vigente no se dice: es lo esperado. Lo demás sí, porque cambia lo que vale. */
 export const nombreEstado = (estado) => (estado in NOMBRE_ESTADO ? NOMBRE_ESTADO[estado] : estado || null);
@@ -521,10 +521,10 @@ async function deLaBase(q) {
 }
 
 /**
- * Lo que todavía no es ley no se busca: un decreto vetado, sin sancionar o que
- * aún no entra en vigor se lee en su decreto, en el registro del Congreso.
+ * Lo que todavía no es ley no se busca: un decreto vetado, sin sancionar,
+ * suspendido o que aún no entra en vigor se lee en su decreto, en el registro del Congreso.
  */
-const NO_VIGENTES = ['vetado', 'pendiente_sancion', 'vigencia_diferida'];
+const NO_VIGENTES = ['vetado', 'pendiente_sancion', 'vigencia_diferida', 'suspendida'];
 export const seBusca = (estado) => !NO_VIGENTES.includes(estado);
 
 let fueraDelBuscador = null;
