@@ -1,3 +1,5 @@
+import { Redirect } from 'expo-router';
+import { FUNCIONES } from '../../config/funciones';
 import {
   View,
   Text,
@@ -3041,7 +3043,7 @@ function CreateDatasetModal({ onClose, onSuccess, bottomInset = 0 }) {
   );
 }
 
-export default function CodexScreen() {
+function CodexScreen() {
   const insets = useSafeAreaInsets();
   const router = useRouter();
   const { isConnected, isConnecting, error: connError, connectWithApple, connectedUser } =
@@ -4330,4 +4332,10 @@ export default function CodexScreen() {
       ) : null}
     </View>
   );
+}
+
+/** Con la función apagada la ruta no se abre ni por enlace directo: vuelve al inicio. */
+export default function CodexScreenRuta() {
+  if (!FUNCIONES.espacios) return <Redirect href="/" />;
+  return <CodexScreen />;
 }

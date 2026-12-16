@@ -28,6 +28,7 @@ import {
 import { Nombrador, Opcion, RESALTADOR, TENUE, etiquetaConteo } from './piezasCarpeta';
 import { TYPE_ACCENT, normalizeTipo } from './tipos';
 import { listSpaces, addItemsToSpace } from '../../utils/codexSpaces';
+import { FUNCIONES } from '../../config/funciones';
 import { roce, toque, agarre, falla } from '../../utils/haptics';
 
 const MENU_ANCHO = 190;
@@ -707,11 +708,13 @@ export default function HistorialSnippets({ onAbrir, onAbrirItem, topInset = 0, 
                   texto="mover a…"
                   onPress={() => setMenu((m) => ({ ...m, vista: 'mover' }))}
                 />
-                <Opcion
-                  icono={<Layers size={15} color={INK.title} />}
-                  texto="a un espacio…"
-                  onPress={abrirEspacios}
-                />
+                {FUNCIONES.espacios ? (
+                  <Opcion
+                    icono={<Layers size={15} color={INK.title} />}
+                    texto="a un espacio…"
+                    onPress={abrirEspacios}
+                  />
+                ) : null}
                 {menu.item.folder_id ? (
                   <Opcion
                     icono={<FolderMinus size={15} color={INK.title} />}

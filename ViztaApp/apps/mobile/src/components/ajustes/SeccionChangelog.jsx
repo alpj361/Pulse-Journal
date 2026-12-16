@@ -15,6 +15,9 @@ const ENTRADAS = [];
 export default function SeccionChangelog() {
   const [abierto, setAbierto] = useState(false);
 
+  // Sin entradas no se muestra: un menú que abre a «nada» no dice nada.
+  if (!ENTRADAS.length) return null;
+
   return (
     <View style={{ marginBottom: 24 }}>
       <GlassCard radius={16}>
